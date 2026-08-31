@@ -10,7 +10,7 @@ General questions about CyberNotes features, configuration, and troubleshooting.
 CyberNotes is a privacy-focused desktop note-taking application. It stores all data locally using SQL.js (SQLite compiled to WebAssembly) — no cloud, no accounts, no tracking.
 
 ### Is CyberNotes free?
-Yes. CyberNotes is free and open source under the GPLv3 license.
+Yes. CyberNotes is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberNotes#-donate).
 
 ### Where is my data stored?
 All data is stored locally in `%APPDATA%\CyberNotes\`. No data is sent to external servers.
