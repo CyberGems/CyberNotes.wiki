@@ -13,4 +13,4 @@
 
 ---
 
-[Changelog](https://https://github.com/CyberGems/CyberNotes/releases) · [Donate](https://github.com/CyberGems/CyberNotes#-donate) · [GitHub](https://github.com/CyberGems/CyberNotes)
+[Changelog](https://https://github.com/CyberGems/CyberNotes/releases) · [Donate](https://github.com/CyberGems/CyberNotes#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberNotes)
