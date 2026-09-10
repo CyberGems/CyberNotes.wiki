@@ -1,6 +1,6 @@
 # Welcome to the CyberNotes Wiki!
 
-**CyberNotes** is a premium, privacy-focused desktop note-taking application with a cyberpunk aesthetic. It stores all data 100% locally using SQL.js (SQLite compiled to WebAssembly) — no cloud, no accounts, no tracking. Features include rich text editing, folders, master password security, and auto-lock.
+**CyberNotes** is a premium, privacy-focused desktop note-taking application with a modern neon aesthetic. It stores all data 100% locally using SQL.js (SQLite compiled to WebAssembly) — no cloud, no accounts, no tracking. Features include rich text editing, folders, master password security, and auto-lock.
 
 Here you can learn about the functions and detailed usage of CyberNotes.
 

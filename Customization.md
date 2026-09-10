@@ -9,7 +9,7 @@ CyberNotes offers extensive customization: 6 visual themes, glass effects, backg
 ### Available Themes
 | Theme | Description |
 |---|---|
-| **Cyber Dark** | Default cyberpunk dark theme |
+| **Cyber Dark** | Default dark theme with neon accents |
 | **Midnight** | Deep blue-dark theme |
 | **Forest** | Green-tinted dark theme |
 | **Cyber Neon** | Vibrant neon accents |
