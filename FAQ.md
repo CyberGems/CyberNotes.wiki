@@ -108,7 +108,7 @@ Export to JSON for a full backup including all notes, folders, and metadata.
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-&-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### Notes are not saving
 - Check if autosave is enabled

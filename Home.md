@@ -39,7 +39,7 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 ### Configuration
 - [Settings](Settings) — All configurable options
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
-- [Installation & Setup](Installation-&-Setup) — Install, build, auto-start
+- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start
 
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions
