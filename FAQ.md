@@ -7,7 +7,7 @@ General questions about CyberNotes features, configuration, and troubleshooting.
 ## General
 
 ### What is CyberNotes?
-CyberNotes is a privacy-focused desktop note-taking application. It stores all data locally using SQL.js (SQLite compiled to WebAssembly) — no cloud, no accounts, no tracking.
+CyberNotes is a privacy-focused desktop note-taking application. It stores all data locally using SQL.js (SQLite compiled to WebAssembly), no cloud, no accounts, no tracking.
 
 ### Is CyberNotes free?
 Yes. CyberNotes is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberNotes#%EF%B8%8F-donate).
@@ -108,7 +108,7 @@ Export to JSON for a full backup including all notes, folders, and metadata.
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### Notes are not saving
 - Check if autosave is enabled

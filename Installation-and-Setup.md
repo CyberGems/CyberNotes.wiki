@@ -32,12 +32,12 @@ This guide covers installing CyberNotes, building from source, and keeping it up
 
 ### Portable
 1. Download the portable build from releases
-2. Run directly — no installation needed
+2. Run directly, no installation needed
 3. Settings stored in application folder
 
 ### Windows SmartScreen
 
-Windows may show a SmartScreen warning the first time you run the CyberNotes installer — this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
+Windows may show a SmartScreen warning the first time you run the CyberNotes installer; this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
 
 To continue:
 
