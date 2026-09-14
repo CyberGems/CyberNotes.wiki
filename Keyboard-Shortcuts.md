@@ -1,62 +1,117 @@
 # Keyboard Shortcuts
 
-Complete reference for all CyberNotes keyboard shortcuts.
+Complete reference guide for all CyberNotes keyboard shortcuts and navigation patterns.
 
 ---
 
 ## Global Shortcuts
 
-These work from any application:
+These system-wide shortcuts work regardless of which application currently has focus:
 
 | Shortcut | Action | Configurable |
 |---|---|---|
-| **Alt+Shift+N** | Toggle notes window | Yes |
+| `Alt+Shift+N` | Toggle CyberNotes window visibility (show or hide) | Yes (Settings → System) |
+
+### Customizing the Global Shortcut
+1. Open **Settings** (gear icon in the sidebar or via the title bar menu).
+2. Go to the **General** / **System** section.
+3. Click the **Global window shortcut** field.
+4. Press your desired key combination (requires at least one modifier key such as `Alt`, `Ctrl`, or `Shift`).
+5. The shortcut updates immediately.
 
 ---
 
-## File Operations
+## Application & Workspace Shortcuts
 
-| Shortcut | Action |
-|---|---|
-| **Ctrl+N** | Create new note |
-| **Ctrl+S** | Save note |
-| **Ctrl+Z** | Undo |
-| **Ctrl+Y** | Redo |
-| **Ctrl+Shift+Z** | Redo (alternative) |
+Quickly manage notes, folders, and searches from anywhere within CyberNotes:
 
----
-
-## Formatting
-
-| Shortcut | Action |
-|---|---|
-| **Ctrl+B** | Bold |
-| **Ctrl+I** | Italic |
-| **Ctrl+U** | Underline |
-| **Ctrl+K** | Insert/edit link |
-| **Tab** | Insert tab / indent |
-| **Shift+Tab** | Remove indent |
+| Shortcut | Action | Description |
+|---|---|---|
+| `Ctrl+N` | New Note | Creates a new note in the current folder and immediately focuses the title field |
+| `Ctrl+Shift+N` | New Folder | Opens the folder creation modal and focuses the folder name input |
+| `Ctrl+F` | Search Notes | Highlights and focuses the search input in the sidebar |
+| `Ctrl+S` | Save Note | Manually saves the current note (useful when autosave is disabled) |
 
 ---
 
-## Navigation
+## Note List Navigation
 
-| Shortcut | Action |
-|---|---|
-| **Escape** | Close modal / clear search |
-| **Arrow keys** | Navigate note list |
+Effortlessly browse and manage your notes using only the keyboard:
+
+| Shortcut | Action | Description |
+|---|---|---|
+| `↑` / `↓` | Navigate Notes | Moves selection up or down through notes with smooth automatic scrolling |
+| `Home` | Jump to First Note | Instantly selects the first note at the top of the list |
+| `End` | Jump to Last Note | Instantly selects the last note at the bottom of the list |
+| `Enter` | Focus Editor | Moves cursor and keyboard focus directly into the editor body to start writing |
+| `Delete` | Delete Note | Opens the confirmation prompt to safely delete the selected note |
+
+> **Tip:** Clicking any note item with the mouse automatically focuses the note list container, enabling instant arrow key navigation right away.
 
 ---
 
-## Customizing the Global Shortcut
+## Editor Cursor & Line Navigation
 
-### Requirements
-- Must include at least one modifier (Alt, Ctrl, Shift)
-- Cannot conflict with system shortcuts
-- Can be disabled entirely
+Navigate through note text with precision:
 
-### How to Change
-1. Go to Settings → System
-2. Click the hotkey field
-3. Press your desired key combination
-4. Save
+| Shortcut | Target | Description |
+|---|---|---|
+| `Home` | Beginning of Line | Moves the cursor to the start of the current visual line |
+| `End` | End of Line | Moves the cursor to the end of the current visual line |
+| `Ctrl+Home` | Beginning of Note | Jumps directly to the very start of the note document |
+| `Ctrl+End` | End of Note | Jumps directly to the very end of the note document |
+
+---
+
+## Editor Selection Shortcuts
+
+Quickly highlight text ranges without reaching for the mouse:
+
+| Shortcut | Target | Description |
+|---|---|---|
+| `Shift+Home` | Select to Line Start | Highlights text from the current cursor position to the start of the line |
+| `Shift+End` | Select to Line End | Highlights text from the current cursor position to the end of the line |
+| `Ctrl+Shift+Home` | Select to Note Start | Highlights all text from the cursor up to the beginning of the note |
+| `Ctrl+Shift+End` | Select to Note End | Highlights all text from the cursor down to the end of the note |
+| `Ctrl+A` | Select All | Selects all content inside the note editor |
+
+---
+
+## Rich Text Formatting & History
+
+Format text and manage editing history inside the editor:
+
+| Shortcut | Action | Description |
+|---|---|---|
+| `Ctrl+B` | Bold | Toggles bold formatting on the selected text |
+| `Ctrl+I` | Italic | Toggles italic formatting on the selected text |
+| `Ctrl+U` | Underline | Toggles underline formatting on the selected text |
+| `Ctrl+K` | Insert / Edit Link | Opens link dialog for the selected text |
+| `Tab` | Indent | Inserts indentation (tab or 4 spaces) |
+| `Shift+Tab` | Outdent | Decreases indentation by removing leading tab or spaces |
+| `Ctrl+Z` | Undo | Reverts the last change in the editor |
+| `Ctrl+Y` / `Ctrl+Shift+Z` | Redo | Reapplies the previously undone change |
+
+---
+
+## Focus & Modal Control
+
+Fluidly move focus between different areas of the application:
+
+| Shortcut | Action | Description |
+|---|---|---|
+| `Escape` | Return to Note List / Close | When typing in the editor, blurs the editor and returns focus to the note list; closes open modals or menus |
+| `Enter` | Confirm / Enter Editor | Enters the editor from the note list; confirms dialogs and form submissions |
+
+---
+
+## Keyboard Flow Summary
+
+CyberNotes is designed to support a 100% mouse-free workflow:
+
+1. Press `Ctrl+N` to create a new note (the title input is automatically focused).
+2. Type the title and press `Enter` to jump straight into the editor body.
+3. Write content using standard shortcuts (`Tab`, `Ctrl+B`, `Ctrl+End`, etc.).
+4. Press `Escape` to return focus to the note list.
+5. Use `↑` and `↓` to browse notes, or `Delete` to remove an unwanted note.
+6. Press `Enter` to jump back into the selected note and keep writing.
