@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberNotes Wiki!</h1>
 
-**CyberNotes** is a premium, privacy-focused desktop note-taking application with a modern neon aesthetic. It stores all data 100% locally using SQL.js (SQLite compiled to WebAssembly), no cloud, no accounts, no tracking. Features include rich text editing, folders, master password security, and auto-lock.
+**CyberNotes** is a privacy-focused note-taking application for Windows with rich text, folders, tabs, and floating notes. It stores all data 100% locally using SQL.js (SQLite compiled to WebAssembly), with no cloud, no accounts, and no tracking. Features include a TipTap rich text editor, master password security, auto-lock, and always-on-top desktop floating notes.
 
 Here you can learn about the functions and detailed usage of CyberNotes.
 
@@ -15,7 +15,7 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 | Feature | Description |
 |---|---|
 | **Rich Text Editing** | TipTap editor with markdown shortcuts |
-| **Organization** | Folders, tabs, favorites, drag & drop |
+| **Organization** | Folders, tabs, floating notes, favorites, drag & drop |
 | **Security** | Master password, auto-lock, privacy shield |
 | **Customization** | 6 themes, glass effects, UI scaling |
 | **Desktop Integration** | System tray, global hotkey, auto-start |
@@ -35,10 +35,10 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 ## Document Index
 
 ### Core Features
-- [Editing](Editing) — Rich text, markdown shortcuts, tools
-- [Organization](Organization) — Folders, tabs, favorites, search
-- [Security](Security) — Password, auto-lock, privacy shield
-- [Customization](Customization) — Themes, glass effects, backgrounds
+- [Editing](Editing): Rich text, markdown shortcuts, tools
+- [Organization](Organization): Folders, tabs, favorites, search
+- [Security](Security): Password, auto-lock, privacy shield
+- [Customization](Customization): Themes, glass effects, backgrounds
 
 ### Configuration
 - [Settings](Settings) — All configurable options

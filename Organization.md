@@ -1,6 +1,6 @@
 # Organization
 
-CyberNotes provides powerful organization tools: folders, tabs, favorites, pinning, and full-text search.
+CyberNotes provides powerful organization tools: folders, tabs, floating notes, favorites, pinning, and full-text search.
 
 ---
 
@@ -26,6 +26,18 @@ CyberNotes provides powerful organization tools: folders, tabs, favorites, pinni
 | **Delete** | Right-click → Delete |
 | **Move notes** | Drag & drop between folders |
 | **Reorder** | Drag to rearrange |
+
+---
+
+## Floating Notes
+
+### Desktop Sticky Widgets
+Detach any note to keep it visible while multitasking:
+- **Convert to floating note**: Right-click any note or click the floating note icon in the editor toolbar.
+- **Always-on-top**: Floats above other application windows on your desktop.
+- **Desktop widget mode**: Optionally hide floating notes from the Windows taskbar to reduce clutter.
+- **Session restore**: Active floating notes can be automatically restored on application startup.
+- **Security integration**: Configurable behavior when the master password locks the app (hide or close to protect sensitive content).
 
 ---
 
@@ -104,11 +116,12 @@ Search across all notes:
 
 ### Recent Tracking
 CyberNotes tracks recent activity:
-- **Edited** — Recently modified notes
-- **Opened** — Recently viewed notes
-- **Created** — Recently created notes
+- **Edited**: Recently modified notes
+- **Opened**: Recently viewed notes
+- **Created**: Recently created notes
 
 ### Session Restoration
 - Remembers open tabs on close
+- Restores active floating notes across sessions
 - Restores last active note
 - Window position and size remembered
