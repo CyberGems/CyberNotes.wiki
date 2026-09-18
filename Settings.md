@@ -12,6 +12,7 @@ CyberNotes provides extensive configuration options accessible through the Setti
 | **Theme** | Cyber Dark, Midnight, Forest, Neon, Light, Graphite |
 | **Color intensity** | 0–100% |
 | **Language** | English / Spanish |
+| **Greeting name** | Name used in time-based greetings |
 | **Custom background** | Background image path |
 | **Glass blur** | 0–40 px |
 | **Overlay opacity** | 0–95% |
@@ -42,7 +43,7 @@ CyberNotes provides extensive configuration options accessible through the Setti
 ### System
 | Setting | Description |
 |---|---|
-| **Toggle hotkey** | Global shortcut (default: Alt+Shift+N) |
+| **Toggle hotkey** | Global shortcut (default: Alt+Shift+N, with restore and validation; see Keyboard Shortcuts) |
 | **Close to tray** | Close button minimizes to tray |
 | **Minimize to tray** | Minimize button hides to tray |
 | **Auto-start** | Launch with Windows |
