@@ -2,6 +2,9 @@
 
 ### [Home](Home)
 
+**Start Here**
+- [How Do You Use CyberNotes?](How-Do-You-Use)
+
 - [Editing](Editing)
 - [Organization](Organization)
 - [Security](Security)

@@ -8,6 +8,8 @@
 
 Here you can learn about the functions and detailed usage of CyberNotes.
 
+> New here? Start with [How do you use CyberNotes?](How-Do-You-Use) for simple everyday examples.
+
 ---
 
 ## Key Features at a Glance
@@ -33,6 +35,9 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 ---
 
 ## Document Index
+
+### Start Here
+- [How Do You Use CyberNotes?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
 - [Editing](Editing): Rich text, markdown shortcuts, tools
