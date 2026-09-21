@@ -19,6 +19,7 @@ CyberNotes provides extensive configuration options accessible through the Setti
 | **Autosave** | Enable/disable autosave |
 | **Auto-check updates** | Check for updates on startup |
 | **Remember last note** | Restore last opened note |
+| **Suite recommendations** | About strip and tray menu entry |
 | **Show line counter** | Line/column display |
 
 ---
@@ -26,9 +27,20 @@ CyberNotes provides extensive configuration options accessible through the Setti
 ### Security
 | Setting | Description |
 |---|---|
-| **Master password** | Set/change password |
+| **Unlock method** | Password or 4 to 8 digit PIN |
+| **Master password** | Set/change secret (current required) |
+| **Recovery code** | One-time code, hint, regenerate |
 | **Auto-lock timeout** | 1 min to 24 hours (0=disabled) |
 | **Privacy shield** | Screen shield when hidden |
+
+---
+
+### Statistics
+| Setting | Description |
+|---|---|
+| **Count statistics** | Local opens and active days (default on) |
+| **Show statistics** | Calculate on demand |
+| **Reset statistics** | Delete history with confirmation |
 
 ---
 

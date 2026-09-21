@@ -58,7 +58,10 @@ Yes. Open multiple notes in tabs. Session restoration remembers open tabs.
 ## Security
 
 ### How do I set a master password?
-Go to Settings → Security → Enable Master Password. Your password is hashed with bcrypt.
+Go to Settings → Security → pick an unlock method (password or 4 to 8 digit PIN). Your secret is hashed with bcrypt. Save the recovery code shown afterwards.
+
+### Forgot master password
+Click "Forgot your password?" on the lock screen and enter your recovery code to set a new secret. Without a configured code, access cannot be restored: export notes first if possible, otherwise the database must be reset.
 
 ### What is auto-lock?
 Auto-lock secures your notes after a period of inactivity. Set the timeout in Settings → Security.
@@ -128,11 +131,6 @@ Expected for new releases until Windows builds enough reputation for the file; s
 ### Spell check not working
 - Verify language settings
 - Check if spell check is enabled
-
-### Forgot master password
-- The password hash is stored locally
-- Reset requires deleting the database
-- Export notes first if possible
 
 ---
 

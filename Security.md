@@ -1,16 +1,24 @@
 # Security
 
-CyberNotes includes robust security features: master password, auto-lock, privacy shield, and Caps Lock manager.
+CyberNotes includes robust security features: PIN or password unlock, offline recovery codes, auto-lock, privacy shield, and Caps Lock manager.
 
 ---
 
-## Master Password
+## Unlock Method (Password or PIN)
 
-### Setting a Password
+### Choosing a Method
 1. Go to Settings → Security
-2. Enable **Master Password**
-3. Enter and confirm your password
-4. Password is hashed with bcrypt before storage
+2. Pick **Unlock method**: Password or PIN (4 to 8 digits)
+3. Enter and confirm the new secret (current one required to change it)
+4. Secrets are hashed with bcrypt before storage; reuse of the current secret is rejected
+
+### Recovery Code
+Each lock secret should have a one-time recovery code:
+1. After saving a password or PIN with no code configured, a dialog shows the generated code
+2. Copy it somewhere safe **away from this computer** and confirm to continue
+3. Regenerate anytime from Settings → Security (old code stops working)
+4. Optional hint field, shown on the lock screen
+5. Forgot flow on the lock screen: enter the code, set a new secret; 5 wrong tries trigger a 30-second cooldown
 
 ### Password Hashing
 - bcryptjs (pure JavaScript)

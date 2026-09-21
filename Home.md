@@ -20,8 +20,8 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 | **Organization** | Folders, tabs, floating notes, favorites, drag & drop |
 | **Security** | Master password, auto-lock, privacy shield |
 | **Customization** | 6 themes, glass effects, UI scaling |
-| **Desktop Integration** | System tray, global hotkey, auto-start |
-| **Data** | Export/Import Markdown, HTML, JSON |
+| **Desktop Integration** | System tray, global hotkey, auto-start, suite recommendations |
+| **Data** | Export/Import Markdown, HTML, JSON; local usage statistics |
 
 ---
 
