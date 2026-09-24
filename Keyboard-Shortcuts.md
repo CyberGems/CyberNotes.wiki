@@ -29,8 +29,10 @@ Quickly manage notes, folders, and searches from anywhere within CyberNotes:
 |---|---|---|
 | `Ctrl+N` | New Note | Creates a new note in the current folder and immediately focuses the title field |
 | `Ctrl+Shift+N` | New Folder | Opens the folder creation modal and focuses the folder name input |
+| `Ctrl+D` | Duplicate Note | Duplicates the current note (same folder, favorite and floating state) and opens the copy |
 | `Ctrl+F` | Search Notes | Highlights and focuses the search input in the sidebar |
 | `Ctrl+S` | Save Note | Manually saves the current note (useful when autosave is disabled) |
+| `Alt+M` | App Menu | Opens the title bar menu (arrows navigate, `Enter` confirms, `Esc` closes) |
 
 ---
 

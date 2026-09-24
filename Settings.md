@@ -35,6 +35,15 @@ CyberNotes provides extensive configuration options accessible through the Setti
 
 ---
 
+### Editor
+| Setting | Description |
+|---|---|
+| **Editor typography** | Base font of the editor |
+| **Floating toolbar** | Mini toolbar on text selection (default on) |
+| **Toolbar buttons** | Choose visible buttons; hidden ones live in the More menu |
+
+---
+
 ### Statistics
 | Setting | Description |
 |---|---|

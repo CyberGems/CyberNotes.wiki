@@ -14,6 +14,9 @@ CyberNotes uses the TipTap editor (ProseMirror) for rich text editing with markd
 | **Underline** | Ctrl+U |
 | **Strikethrough** | Toolbar button |
 | **Highlight** | Toolbar button |
+| **Font family / size** | Toolbar combos (apply to the selection) |
+| **Alignment** | Toolbar buttons (left, center, right, justify) |
+| **Clear formatting** | Toolbar button |
 
 ### Headings
 | Heading | Markdown Shortcut |
@@ -89,6 +92,11 @@ The status bar shows:
 - Toggle line numbers in Settings
 - Shows in the editor gutter
 - Helps with navigation in long documents
+
+### Version History
+- Automatic local snapshots while editing (at most one every 5 minutes, up to 50 per note)
+- Open from the history button in the note toolbar
+- Preview any version and restore it with one click (current version is preserved first)
 
 ---
 
