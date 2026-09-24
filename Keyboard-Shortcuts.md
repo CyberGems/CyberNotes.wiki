@@ -88,7 +88,16 @@ Format text and manage editing history inside the editor:
 | `Ctrl+B` | Bold | Toggles bold formatting on the selected text |
 | `Ctrl+I` | Italic | Toggles italic formatting on the selected text |
 | `Ctrl+U` | Underline | Toggles underline formatting on the selected text |
+| `Ctrl+H` | Highlight | Toggles highlight on the selected text |
+| `Ctrl+Shift+S` | Strikethrough | Toggles strikethrough on the selected text |
+| `Ctrl+1` / `Ctrl+2` | Headings 1–2 | Toggles heading level (also `Ctrl+Alt+1/2`) |
+| `Ctrl+8` / `Ctrl+7` | Bullet / numbered list | Toggles lists |
+| `Ctrl+Q` | Blockquote | Toggles quote block |
+| `Ctrl+L` / `Ctrl+E` / `Ctrl+R` / `Ctrl+J` | Align left / center / right / justify | Paragraph alignment, Word style |
 | `Ctrl+K` | Insert / Edit Link | Opens link dialog for the selected text |
+| `Ctrl+G` | Insert Image | Opens the image picker |
+| `Ctrl+Space` | Clear Formatting | Removes marks and block styles from the selection |
+| `Alt+F` / `Alt+T` | Font / size | Focuses the font family or size combo |
 | `Tab` | Indent | Inserts indentation (tab or 4 spaces) |
 | `Shift+Tab` | Outdent | Decreases indentation by removing leading tab or spaces |
 | `Ctrl+Z` | Undo | Reverts the last change in the editor |
