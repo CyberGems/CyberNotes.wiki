@@ -33,6 +33,7 @@ Quickly manage notes, folders, and searches from anywhere within CyberNotes:
 | `Ctrl+F` | Search Notes | Highlights and focuses the search input in the sidebar |
 | `Ctrl+S` | Save Note | Manually saves the current note (useful when autosave is disabled) |
 | `Alt+M` | App Menu | Opens the title bar menu (arrows navigate, `Enter` confirms, `Esc` closes) |
+| `F3` | Find in Note | Opens the in-note search bar; `Enter` next match, `Shift+Enter` previous, `Esc` closes |
 
 ---
 
@@ -97,6 +98,7 @@ Format text and manage editing history inside the editor:
 | `Ctrl+K` | Insert / Edit Link | Opens link dialog for the selected text |
 | `Ctrl+G` | Insert Image | Opens the image picker |
 | `Ctrl+Space` | Clear Formatting | Removes marks and block styles from the selection |
+| `Shift+F3` | Cycle Case | Rotates lowercase → UPPERCASE → Capitalize Each Word |
 | `Alt+F` / `Alt+T` | Font / size | Focuses the font family or size combo |
 | `Tab` | Indent | Inserts indentation (tab or 4 spaces) |
 | `Shift+Tab` | Outdent | Decreases indentation by removing leading tab or spaces |
