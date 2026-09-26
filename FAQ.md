@@ -32,7 +32,7 @@ Yes. Type markdown shortcuts (`##`, `>`, `-`, etc.) for instant formatting.
 Yes. Insert images into notes. They are stored locally in `%APPDATA%\CyberNotes\images\`.
 
 ### Is there spell check?
-Yes. Bilingual spell checking for English and Spanish.
+Yes. Multi-language spell checking with a footer badge to switch dictionaries. See [Editing](Editing#spell-check).
 
 ### Does notes save automatically?
 Yes. Autosave is enabled by default. You can also manually save with Ctrl+S.
@@ -130,7 +130,8 @@ Expected for new releases until Windows builds enough reputation for the file; s
 
 ### Spell check not working
 - Verify language settings
-- Check if spell check is enabled
+- Check if spell check is enabled (footer badge)
+- A newly enabled language needs internet once to download its dictionary
 
 ---
 

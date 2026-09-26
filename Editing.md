@@ -114,10 +114,15 @@ Right-click selected text for:
 | **Link** | Insert or edit link |
 
 ### Spell Check
-Bilingual spell checking (English/Spanish):
+Multi-language spell checking (Chromium dictionaries):
 - Misspelled words underlined in red
 - Right-click for suggestions
 - Add to dictionary option
+- Footer badge shows the active dictionaries: click it to toggle the checker on/off or enable several languages at once (handy for bilingual writing)
+
+Each language dictionary downloads automatically the first time you enable it (internet needed that once); afterwards everything works offline, no manual install.
+
+Manage your custom words (added via "Add to dictionary") in Settings → General → Spell checker: search the list, remove words, or add new ones.
 
 ---
 
