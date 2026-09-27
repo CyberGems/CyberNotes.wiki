@@ -98,6 +98,14 @@ The status bar shows:
 - Open from the history button in the note toolbar
 - Preview any version and restore it with one click (current version is preserved first)
 
+### How Snapshots Are Saved
+Each snapshot stores the previous content whenever a note is persisted:
+- Autosave mode: snapshots accumulate as you type (throttled, so at most one every 5 minutes per note)
+- Manual mode: one snapshot per manual save (Ctrl+S), same throttle
+- Caps: 50 snapshots per note (oldest pruned first) and 1 MB per revision (notes with heavy images are skipped)
+- Restoring a version first saves the current content as a snapshot, so nothing is lost
+- All 100% local; snapshots are not included in JSON backups
+
 ---
 
 ## Context Menu
