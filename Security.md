@@ -75,10 +75,11 @@ When the app is hidden or minimized:
 ## Caps Lock Manager
 
 ### What It Does
-Monitors Caps Lock state and:
-- Auto-off after inactivity
-- Countdown timer before turning off
-- Sound notifications
+Monitors Caps Lock state in the editor and can:
+- Turn Caps Lock off after a configurable keyboard-idle period (5 seconds to 24 hours)
+- Show the active state and countdown/progress in the title bar
+- Display a dismissible notice after automatic shutoff
+- Play optional sound notifications
 
 ### Sound Presets
 | Preset | Description |

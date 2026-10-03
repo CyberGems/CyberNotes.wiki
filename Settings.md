@@ -41,6 +41,7 @@ CyberNotes provides extensive configuration options accessible through the Setti
 | **Editor typography** | Base font of the editor |
 | **Floating toolbar** | Mini toolbar on text selection (default on) |
 | **Toolbar buttons** | Choose visible buttons; hidden ones live in the More menu |
+| **Keyboard indicators** | Show CAPS, NUM and INS status indicators in the editor footer |
 
 ---
 
@@ -56,6 +57,8 @@ CyberNotes provides extensive configuration options accessible through the Setti
 ### Caps Lock
 | Setting | Description |
 |---|---|
+| **Auto-unlock on inactivity** | Turns Caps Lock off after keyboard inactivity in the editor; choose a delay from 5 seconds to 24 hours |
+| **Title-bar status** | Shows the active state and countdown/progress; a dismissible notice appears after automatic shutoff |
 | **Sound preset** | Off, Click, Beep, Chime, Glitch |
 | **Sound scope** | App-only or Global |
 

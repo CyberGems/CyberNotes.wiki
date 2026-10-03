@@ -143,11 +143,17 @@ Manage your custom words (added via "Add to dictionary") in Settings → General
 - Manual save with Ctrl+S
 
 ### Save States
+The save indicator appears in the editor footer and floating-note toolbar. It shows the current state and, after a successful save, the save time. Hover or keyboard focus reveals the full date and time.
+
 | State | Indicator |
 |---|---|
-| **Saved** | All changes persisted |
-| **Saving** | Write in progress |
-| **Draft** | Unsaved changes |
+| **Saved** | Changes are persisted; the last-save time is shown |
+| **Saving** | A write is in progress |
+| **Pending** | Changes are waiting to save. Autosave waits for the typing delay; in manual mode, save with `Ctrl+S` |
+| **Error** | The latest save failed |
+
+### Floating Note Toolbar
+When a floating note is too narrow to show every toolbar action, place the pointer over the toolbar and use the mouse wheel to scroll horizontally to the hidden buttons.
 
 ---
 

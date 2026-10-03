@@ -35,7 +35,7 @@ Yes. Insert images into notes. They are stored locally in `%APPDATA%\CyberNotes\
 Yes. Multi-language spell checking with a footer badge to switch dictionaries. See [Editing](Editing#spell-check).
 
 ### Does notes save automatically?
-Yes. Autosave is enabled by default. You can also manually save with Ctrl+S.
+Yes. Autosave is enabled by default, and Ctrl+S saves manually. The editor footer and floating notes show the current save state and the time of the last successful save; hover or keyboard focus reveals its full date and time.
 
 ---
 
@@ -70,7 +70,7 @@ Auto-lock secures your notes after a period of inactivity. Set the timeout in Se
 The privacy shield hides note content when the app is minimized or hidden, preventing shoulder surfing.
 
 ### What is the Caps Lock Manager?
-It monitors Caps Lock state and can auto-off after inactivity with sound notifications.
+It can turn Caps Lock off after an adjustable period of keyboard inactivity in the editor. The title bar shows its state and countdown, and a dismissible notice confirms automatic shutoff. Sound notifications are optional.
 
 ---
 

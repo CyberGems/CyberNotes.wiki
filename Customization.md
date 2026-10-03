@@ -71,9 +71,9 @@ Set a custom background image:
 ## UI Scaling
 
 ### Scale Adjustment
-- Adjust interface size
-- Adapt to display resolution
-- Accessibility option
+- Use the footer slider to increase or decrease interface size.
+- The title-bar More menu and its nested items follow the selected interface scale.
+- Adjust the scale to suit high-DPI displays or compact windows.
 
 ---
 

@@ -98,7 +98,7 @@ Format text and manage editing history inside the editor:
 | `Ctrl+K` | Insert / Edit Link | Opens link dialog for the selected text |
 | `Ctrl+G` | Insert Image | Opens the image picker |
 | `Ctrl+Space` | Clear Formatting | Removes marks and block styles from the selection |
-| `Shift+F3` | Cycle Case | Rotates lowercase → UPPERCASE → Capitalize Each Word |
+| `Shift+F3` | Cycle Case | Repeats through sentence case → lowercase → UPPERCASE → Capitalize Each Word → tOGGLE cASE |
 | `Alt+F` / `Alt+T` | Font / size | Focuses the font family or size combo |
 | `Tab` | Indent | Inserts indentation (tab or 4 spaces) |
 | `Shift+Tab` | Outdent | Decreases indentation by removing leading tab or spaces |

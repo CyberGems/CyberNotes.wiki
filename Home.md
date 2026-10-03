@@ -21,7 +21,8 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 | **Security** | Master password, auto-lock, privacy shield |
 | **Customization** | 6 themes, glass effects, UI scaling |
 | **Desktop Integration** | System tray, global hotkey, auto-start, suite recommendations |
-| **Data** | Export/Import Markdown, HTML, JSON; local usage statistics |
+| **Data** | Export/import for Markdown, HTML and JSON; local usage statistics |
+| **Save Feedback** | Timestamped save status in the editor and floating notes |
 
 ---
 
