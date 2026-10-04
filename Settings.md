@@ -20,7 +20,19 @@ CyberNotes provides extensive configuration options accessible through the Setti
 | **Auto-check updates** | Check for updates on startup |
 | **Remember last note** | Restore last opened note |
 | **Suite recommendations** | About strip and tray menu entry |
-| **Show line counter** | Line/column display |
+
+### Quick Settings
+Open **More → Quick Settings** in the title bar for common editor controls:
+
+| Control | Description |
+|---|---|
+| **Minimap** | Show or hide the document overview |
+| **Line counter** | Show the total line count in the status bar |
+| **Line gutter** | Show or hide line numbers beside the editor |
+| **Keyboard indicators** | Show CAPS, NUM and INS states in the footer |
+| **Word count** | Show the word count in the status bar |
+| **Floating toolbar** | Show or hide the toolbar that appears with selected text |
+
 
 ---
 

@@ -16,7 +16,9 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 
 | Feature | Description |
 |---|---|
-| **Rich Text Editing** | TipTap editor with markdown shortcuts |
+| **Rich Text Editing** | TipTap editor with markdown shortcuts, lists, code and media |
+| **Character Tools** | Searchable symbol and Emoji 18.0 pickers with batch insertion |
+| **Adaptive Workspace** | Collapse the sidebar or line-number gutter; menus adapt to the screen |
 | **Organization** | Folders, tabs, floating notes, favorites, drag & drop |
 | **Security** | Master password, auto-lock, privacy shield |
 | **Customization** | 6 themes, glass effects, UI scaling |

@@ -84,14 +84,23 @@ The status bar shows:
 | **Reading time** | Estimated reading duration |
 
 ### Minimap
-- Toggle minimap in Settings
-- Shows overview of document structure
-- Quick navigation by clicking
+- Toggle it in the **More → Quick Settings** menu.
+- Shows an overview of the document and lets you navigate by clicking.
 
-### Line Numbers
-- Toggle line numbers in Settings
-- Shows in the editor gutter
-- Helps with navigation in long documents
+### Line Numbers and Continuation Guides
+- Toggle the line-number gutter in **More → Quick Settings** or with the slim control on the editor’s left edge.
+- The gutter shows line numbers and continuation markers for wrapped lines throughout the note.
+- Right-click the gutter to show or hide continuation guides.
+- Toggle the total line counter separately in **More → Quick Settings**; it appears in the status bar.
+
+## Character and Emoji Pickers
+
+Use the **Σ** and smiley buttons in the editor toolbar to open the character map or emoji picker.
+
+- Browse categories or search by character, name, keyword, or Unicode code point.
+- Click an item to insert it. Double-click an item to insert it and close the picker.
+- Select the pin button to prepare several items. Double-click items or use **Add** to collect them, then copy the collection or insert it into the note.
+- The **Recent** category keeps recently used items within easy reach.
 
 ### Version History
 - Automatic local snapshots while editing (at most one every 5 minutes, up to 50 per note)

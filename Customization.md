@@ -77,6 +77,12 @@ Set a custom background image:
 
 ---
 
+## Compact Workspace
+
+- Collapse or expand the left sidebar with its rail control to make more room for the editor.
+- Hide or restore the line-number gutter with the control on the editor’s left edge.
+- The title-bar **More** menu adapts to the available screen space, and its items follow the interface scale.
+
 ## Language
 
 ### Bilingual Support
