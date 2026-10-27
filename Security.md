@@ -106,7 +106,7 @@ Monitors Caps Lock state in the editor and can:
 ## Data Encryption
 
 ### Storage
-- SQL.js database stored locally
+- SQLite database (better-sqlite3) stored locally
 - Images in local app data
 - No cloud transmission
 - No server communication
@@ -116,5 +116,5 @@ Monitors Caps Lock state in the editor and can:
 |---|---|
 | **Database** | `%APPDATA%\CyberNotes\cybernotes.db` |
 | **Images** | `%APPDATA%\CyberNotes\images\` |
-| **Settings** | SQL.js settings table |
-| **Password hash** | SQL.js settings table |
+| **Settings** | SQLite settings table |
+| **Password hash** | SQLite settings table |

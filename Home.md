@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberNotes Wiki!</h1>
 
-**CyberNotes** is a privacy-focused note-taking application for Windows with rich text, folders, tabs, and floating notes. It stores all data 100% locally using SQL.js (SQLite compiled to WebAssembly), with no cloud, no accounts, and no tracking. Features include a TipTap rich text editor, master password security, auto-lock, and always-on-top desktop floating notes.
+**CyberNotes** is a privacy-focused note-taking application for Windows with rich text, folders, tabs, and floating notes. It stores all data 100% locally in a SQLite database (better-sqlite3 with WAL), with no cloud, no accounts, and no tracking. Features include a TipTap rich text editor, master password security, auto-lock, and always-on-top desktop floating notes.
 
 Here you can learn about the functions and detailed usage of CyberNotes.
 
@@ -23,7 +23,7 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 | **Security** | Master password, auto-lock, privacy shield |
 | **Customization** | 6 themes, glass effects, UI scaling |
 | **Desktop Integration** | System tray, global hotkey, auto-start, suite recommendations |
-| **Data** | Export/import for Markdown, HTML and JSON; local usage statistics |
+| **Data** | Export/import for Markdown, HTML and JSON; automatic backups; local usage statistics |
 | **Save Feedback** | Timestamped save status in the editor and floating notes |
 
 ---

@@ -7,7 +7,7 @@ General questions about CyberNotes features, configuration, and troubleshooting.
 ## General
 
 ### What is CyberNotes?
-CyberNotes is a privacy-focused desktop note-taking application with rich text, folders, tabs, and floating notes. It stores all data 100% locally using SQL.js (SQLite compiled to WebAssembly), with no cloud, no accounts, and no tracking.
+CyberNotes is a privacy-focused desktop note-taking application with rich text, folders, tabs, and floating notes. It stores all data 100% locally in a SQLite database (better-sqlite3 with WAL), with no cloud, no accounts, and no tracking.
 
 ### Is CyberNotes free?
 Yes. CyberNotes is free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberNotes#%EF%B8%8F-donate).
@@ -104,7 +104,10 @@ Yes. Export as Markdown, HTML, or JSON backup.
 Yes. Import from JSON backup. A safety backup is created automatically before import.
 
 ### How do I backup my data?
-Export to JSON for a full backup including all notes, folders, and metadata.
+Export to JSON for a full backup including all notes, folders, metadata, and images. CyberNotes can also create automatic backups on a schedule you choose: each copy is a single portable file with the database and images, kept in a folder of your choice with the last 1 to 7 copies. Restore any of them from Settings → Backup & Data.
+
+### Can I delete everything at once?
+Yes. Settings → Backup & Data has a Danger Zone action that permanently deletes notes, folders, sticky notes, images, statistics, and settings, including the access password. Automatic backups are kept. This cannot be undone.
 
 ---
 

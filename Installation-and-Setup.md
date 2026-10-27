@@ -139,7 +139,7 @@ Right-click the tray icon for:
 |---|---|
 | **Database** | `%APPDATA%\CyberNotes\cybernotes.db` |
 | **Images** | `%APPDATA%\CyberNotes\images\` |
-| **Settings** | SQL.js settings table |
+| **Settings** | SQLite settings table |
 
 ---
 

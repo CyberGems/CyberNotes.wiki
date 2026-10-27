@@ -100,7 +100,7 @@ Export your notes:
 
 ### Import
 Restore from backup:
-1. Go to Settings → Data → **Import**
+1. Go to Settings → Backup & Data → **Import**
 2. Select JSON backup file
 3. Automatic safety backup created before import
 4. Notes are restored
@@ -110,17 +110,30 @@ Restore from backup:
 - Backup includes all folders and notes
 - Images included in JSON backup
 
+### Automatic Backups
+Scheduled copies created in the background (Settings → Backup & Data):
+
+| Setting | Options |
+|---|---|
+| **Automatic backup** | On by default |
+| **Frequency** | Every 6 hours, 12 hours, daily (default) or weekly |
+| **Copies kept** | 1, 3 (default), 5 or 7; the oldest ones are deleted automatically |
+| **Backups folder** | Any folder (default: inside the CyberNotes data folder) |
+
+- Each backup is a single portable JSON file that carries the database and the images together
+- Use **Back up now** to create a copy immediately and **Restore…** to recover a backup from inside the app
+
 ---
 
 ## Database
 
 ### Storage
-- SQL.js (SQLite compiled to WebAssembly)
+- better-sqlite3 (SQLite with WAL journaling)
 - Single database file: `cybernotes.db`
 - Location: `%APPDATA%\CyberNotes\`
 
 ### Performance
-- Deferred writes (1500ms coalescing)
+- WAL journaling persists every write automatically (no manual flush)
 - Minimizes disk I/O
 - Lightweight list queries (no content HTML)
 - Full content loaded only on open
@@ -141,3 +154,14 @@ Reset all settings to defaults:
 3. Confirm the reset
 
 > ⚠️ This clears all settings. Notes are preserved unless explicitly deleted.
+
+---
+
+## Danger Zone
+
+### Delete All Data
+Permanently delete all data (Settings → Backup & Data → Danger Zone):
+1. Click **Delete all**
+2. Confirm the warning dialog
+
+> ⚠️ Deletes notes, folders, sticky notes, images, statistics, and settings, including the access password. Automatic backups are kept. This cannot be undone.
