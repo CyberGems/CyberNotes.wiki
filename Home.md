@@ -21,7 +21,7 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 | **Adaptive Workspace** | Collapse the sidebar or line-number gutter; menus adapt to the screen |
 | **Organization** | Folders, tabs, floating notes, favorites, drag & drop |
 | **Security** | Master password, auto-lock, privacy shield |
-| **Customization** | 6 themes, glass effects, UI scaling |
+| **Customization** | 3 themes, glass effects, UI scaling |
 | **Desktop Integration** | System tray, global hotkey, auto-start, suite recommendations |
 | **Data** | Export/import for Markdown, HTML and JSON; automatic backups; local usage statistics |
 | **Save Feedback** | Timestamped save status in the editor and floating notes |
@@ -32,8 +32,9 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 
 1. Download from [Releases](https://github.com/CyberGems/CyberNotes/releases/latest)
 2. Run the installer
-3. Create your first note
-4. Press `Alt+Shift+N` to toggle the window
+3. Complete the first-run setup (language, theme and optional name)
+4. Create your first note
+5. Press `Alt+Shift+N` to toggle the window
 
 ---
 

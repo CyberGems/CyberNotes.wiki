@@ -1,6 +1,6 @@
 # Customization
 
-CyberNotes offers extensive customization: 6 visual themes, glass effects, backgrounds, and UI scaling.
+CyberNotes offers extensive customization: 3 visual themes, glass effects, backgrounds, and UI scaling.
 
 ---
 
@@ -9,18 +9,16 @@ CyberNotes offers extensive customization: 6 visual themes, glass effects, backg
 ### Available Themes
 | Theme | Description |
 |---|---|
-| **Cyber Dark** | Default dark theme with neon accents |
-| **Midnight** | Deep blue-dark theme |
-| **Forest** | Green-tinted dark theme |
-| **Cyber Neon** | Vibrant neon accents |
-| **Light** | Light color scheme |
-| **Graphite** | Neutral gray theme |
+| **CyberNotes** | Default dark theme with a colour accent |
+| **Gray** | Refined grayscale theme, no colour |
+| **Light** | Light theme with a colour accent |
 
 ### Color Intensity
-Adjust color vibrancy for colorful themes:
+Adjust color vibrancy for the colorful theme:
 - **0%** — Muted, minimal color
 - **100%** — Full vibrant color
 - Applies to accents, highlights, and UI elements
+- Only the **CyberNotes** theme responds to this setting; Gray and Light are not affected
 
 ### Theme System
 - CSS custom properties driven
@@ -82,6 +80,18 @@ Set a custom background image:
 - Collapse or expand the left sidebar with its rail control to make more room for the editor.
 - Hide or restore the line-number gutter with the control on the editor’s left edge.
 - The title-bar **More** menu adapts to the available screen space, and its items follow the interface scale.
+
+## Toolbars
+
+### Toolbar Visibility
+- The editor toolbar arranges its controls in two balanced rows.
+- Use **Show all** to reveal every action, or pick exactly which buttons stay visible through the visibility checklists in Settings → Editor.
+- Hidden buttons remain reachable in the title-bar **More** menu.
+
+### Context Toolbars
+- The floating toolbar on text selection and the table toolbar can be dismissed temporarily.
+- A dismissed context toolbar returns for a new selection or when you re-enter the element.
+- The table toolbar visibility is also configurable in Settings → Editor.
 
 ## Language
 

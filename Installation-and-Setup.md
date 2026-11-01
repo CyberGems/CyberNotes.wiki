@@ -35,6 +35,15 @@ This guide covers installing CyberNotes, building from source, and keeping it up
 2. Run directly, no installation needed
 3. Settings stored in application folder
 
+### First-Run Setup
+
+The first time CyberNotes starts, a welcome screen appears before any note is created:
+
+1. Choose the interface language; the welcome notes are created in that language
+2. Pick a theme, previewed live as you choose
+3. Optionally set the name used in time-based greetings (you can skip it)
+4. Finish to create the welcome notes, or close the app straight from the welcome screen
+
 ### Windows SmartScreen
 
 Windows may show a SmartScreen warning the first time you run the CyberNotes installer; this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.

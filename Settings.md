@@ -9,7 +9,7 @@ CyberNotes provides extensive configuration options accessible through the Setti
 ### General
 | Setting | Description |
 |---|---|
-| **Theme** | Cyber Dark, Midnight, Forest, Neon, Light, Graphite |
+| **Theme** | CyberNotes, Gray, Light |
 | **Color intensity** | 0–100% |
 | **Language** | English / Spanish |
 | **Greeting name** | Name used in time-based greetings |

@@ -77,12 +77,9 @@ It can turn Caps Lock off after an adjustable period of keyboard inactivity in t
 ## Customization
 
 ### What themes are available?
-- Cyber Dark (default)
-- Midnight
-- Forest
-- Cyber Neon
+- CyberNotes (default)
+- Gray
 - Light
-- Graphite
 
 ### Can I use a custom background?
 Yes. Set a custom wallpaper in Settings → Appearance.
