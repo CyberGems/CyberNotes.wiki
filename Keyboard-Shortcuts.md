@@ -11,6 +11,7 @@ These system-wide shortcuts work regardless of which application currently has f
 | Shortcut | Action | Configurable |
 |---|---|---|
 | `Alt+Shift+N` | Toggle CyberNotes window visibility (show or hide) | Yes (Settings → System) |
+| `Alt+Shift+F` | Create new floating note | Yes (Settings → Floating Notes) |
 
 ### Customizing the Global Shortcut
 1. Open **Settings** (gear icon in the sidebar or via the title bar menu).
@@ -29,7 +30,7 @@ Quickly manage notes, folders, and searches from anywhere within CyberNotes:
 |---|---|---|
 | `Ctrl+N` | New Note | Creates a new note in the current folder and immediately focuses the title field |
 | `Ctrl+Shift+N` | New Folder | Opens the folder creation modal and focuses the folder name input |
-| `Ctrl+D` | Duplicate Note | Duplicates the current note (same folder, favorite and floating state) and opens the copy |
+| `Ctrl+D` | Duplicate Note | Duplicates the selected note in the note list (inside the editor, applies strikethrough) |
 | `Ctrl+F` | Search Notes | Highlights and focuses the search input in the sidebar |
 | `Ctrl+S` | Save Note | Manually saves the current note (useful when autosave is disabled) |
 | `Alt+M` | App Menu | Opens the title bar menu (arrows navigate, `Enter` confirms, `Esc` closes) |
@@ -90,13 +91,18 @@ Format text and manage editing history inside the editor:
 | `Ctrl+I` | Italic | Toggles italic formatting on the selected text |
 | `Ctrl+U` | Underline | Toggles underline formatting on the selected text |
 | `Ctrl+H` | Highlight | Toggles highlight on the selected text |
-| `Ctrl+Shift+S` | Strikethrough | Toggles strikethrough on the selected text |
+| `Ctrl+D` | Strikethrough | Toggles strikethrough on the selected text |
+| `Alt+C` | Code block | Toggles code block formatting |
 | `Ctrl+1` / `Ctrl+2` | Headings 1–2 | Toggles heading level (also `Ctrl+Alt+1/2`) |
 | `Ctrl+8` / `Ctrl+7` | Bullet / numbered list | Toggles lists |
 | `Ctrl+Q` | Blockquote | Toggles quote block |
 | `Ctrl+L` / `Ctrl+E` / `Ctrl+R` / `Ctrl+J` | Align left / center / right / justify | Paragraph alignment, Word style |
 | `Ctrl+K` | Insert / Edit Link | Opens link dialog for the selected text |
 | `Ctrl+G` | Insert Image | Opens the image picker |
+| `Ctrl+T` | Insert Table | Opens table insert configuration |
+| `Alt+V` | Insert Video | Opens video embed dialog |
+| `Alt+M` | Character Map | Opens special characters map |
+| `Alt+E` | Emoji Picker | Opens emoji selector modal |
 | `Ctrl+Space` | Clear Formatting | Removes marks and block styles from the selection |
 | `Shift+F3` | Cycle Case | Repeats through sentence case → lowercase → UPPERCASE → Capitalize Each Word → tOGGLE cASE |
 | `Alt+F` / `Alt+T` | Font / size | Focuses the font family or size combo |

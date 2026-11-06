@@ -57,6 +57,20 @@ Open **More → Quick Settings** in the title bar for common editor controls:
 
 ---
 
+### Floating Notes
+| Setting | Description |
+|---|---|
+| **Global shortcut** | Configurable global hotkey (default: `Alt+Shift+F`) to create a floating note anywhere |
+| **Default color** | Choose from 10 colors (including Cyber Red) or Random for new floating notes |
+| **Default opacity** | Window opacity for newly spawned notes (20%–100%) |
+| **Pin by default** | Keep new floating notes always on top |
+| **Default zoom** | Initial zoom level (70%–150%) |
+| **Default window size** | Compact (240×260), Normal (280×320), Wide (360×300), or Large (420×460) |
+| **Restore on startup** | Automatically reload open floating notes when CyberNotes launches |
+| **Taskbar visibility** | Hide floating notes from the Windows taskbar |
+
+---
+
 ### Statistics
 | Setting | Description |
 |---|---|
