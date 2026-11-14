@@ -1,3 +1,5 @@
+**English** · [Español](Editing-es)
+
 # Editing
 
 CyberNotes uses the TipTap editor (ProseMirror) for rich text editing with markdown shortcuts, document tools, and autosave.

@@ -1,3 +1,5 @@
+**English** · [Español](FAQ-es)
+
 # Frequently Asked Questions
 
 General questions about CyberNotes features, configuration, and troubleshooting.

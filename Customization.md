@@ -1,3 +1,5 @@
+**English** · [Español](Customization-es)
+
 # Customization
 
 CyberNotes offers extensive customization: 3 visual themes, glass effects, backgrounds, and UI scaling.

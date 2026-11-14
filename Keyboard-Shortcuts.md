@@ -1,3 +1,5 @@
+**English** · [Español](Keyboard-Shortcuts-es)
+
 # Keyboard Shortcuts
 
 Complete reference guide for all CyberNotes keyboard shortcuts and navigation patterns.

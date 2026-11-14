@@ -1,10 +1,24 @@
 ## CyberNotes Wiki
 
+<details>
+<summary>Español — índice</summary>
+
+### [Inicio](Home-es)
+
+- [¿Cómo se usa CyberNotes?](How-Do-You-Use-es)
+- [Edición](Editing-es)
+- [Organización](Organization-es)
+- [Seguridad](Security-es)
+- [Personalización](Customization-es)
+- [Configuración](Settings-es)
+- [Atajos de teclado](Keyboard-Shortcuts-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+- [Preguntas frecuentes](FAQ-es)
+</details>
+
 ### [Home](Home)
 
-**Start Here**
 - [How Do You Use CyberNotes?](How-Do-You-Use)
-
 - [Editing](Editing)
 - [Organization](Organization)
 - [Security](Security)
@@ -16,4 +30,4 @@
 
 ---
 
-[Changelog](https://https://github.com/CyberGems/CyberNotes/releases) · [Donate](https://github.com/CyberGems/CyberNotes#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberNotes)
+[Changelog](https://github.com/CyberGems/CyberNotes/releases) · [Donate](https://github.com/CyberGems/CyberNotes#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberNotes)

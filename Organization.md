@@ -1,3 +1,5 @@
+**English** · [Español](Organization-es)
+
 # Organization
 
 CyberNotes provides powerful organization tools: folders, tabs, floating notes, favorites, pinning, and full-text search.

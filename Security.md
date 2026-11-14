@@ -1,3 +1,5 @@
+**English** · [Español](Security-es)
+
 # Security
 
 CyberNotes includes robust security features: PIN or password unlock, offline recovery codes, auto-lock, privacy shield, and Caps Lock manager.
