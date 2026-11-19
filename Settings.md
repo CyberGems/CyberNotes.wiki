@@ -2,149 +2,109 @@
 
 # Settings
 
-CyberNotes provides extensive configuration options accessible through the Settings modal.
+CyberNotes groups its options in six tabs of the Settings modal: `GENERAL`, `APPEARANCE`, `FLOATING NOTES`, `SECURITY`, `BACKUP & DATA` and `STATISTICS`.
 
 ---
 
-## Settings Categories
+## GENERAL
 
-### General
+| Setting | Description |
+|---|---|
+| **Interface Language** | Español / English, applied immediately |
+| **Greeting name** | Name used in CyberNotes greetings (`Your name`) |
+| **Close to system tray** | Pressing X keeps the app running in the tray |
+| **Minimize to system tray** | Minimizing hides the window from the taskbar |
+| **Keep visible in the system tray** | Keeps the tray icon visible (hides it when off) |
+| **Suite recommendations** | About strip and tray menu entry |
+| **Start with Windows (minimized)** | Opens in the tray when Windows starts |
+| **Global window shortcut** | Show/hide hotkey (default `Alt+Shift+N`), with restore and clear |
+| **Restore latest tabs session** | Reopens all tabs and the active note from the last session |
+| **Autosave** | Saves while you type; when off, use the Save button |
+| **Auto-unlock Caps Lock on inactivity** | Turns Caps Lock off after a configurable keyboard inactivity period, with **Inactivity timeout**, **Caps Lock Sound** (Muted, Mechanical Click, Cyber-Beep Chirp, Digital Chime, Glitch Blip), **Preview** and **Sound Scope** (only inside the app or global) |
+| **Dismissed warnings** | Count of dismissed notices with **Restore warnings** |
+| **Personal dictionary** | Words added to the spell checker |
+
+## APPEARANCE
+
 | Setting | Description |
 |---|---|
 | **Theme** | CyberNotes, Gray, Light |
-| **Color intensity** | 0–100% |
-| **Language** | English / Spanish |
-| **Greeting name** | Name used in time-based greetings |
-| **Custom background** | Background image path |
-| **Glass blur** | 0–40 px |
-| **Overlay opacity** | 0–95% |
-| **Autosave** | Enable/disable autosave |
-| **Auto-check updates** | Check for updates on startup |
-| **Remember last note** | Restore last opened note |
-| **Suite recommendations** | About strip and tray menu entry |
+| **Color Intensity** | 0–100 % for themes with colour (not applicable to Gray or Light) |
+| **Custom Background** | Background image with **Change image** |
+| **Glass Blur Effect** | 0–40 px |
+| **Overlay Opacity** | 0–95 % |
+| **Tab Width** | Normal or Wide (+30 %) |
+| **Show line counter** | Current line and column |
+| **Line numbers (gutter)** | Numbering on the left |
+| **Wrapped line guides** | Marks wrapped continuation rows in the gutter |
+| **Minimap** | Document overview |
+| **Word counter** | Words, characters and reading time in the status bar |
+| **Keyboard indicators** | CAPS, NUM and INS in the editor footer |
+| **Floating text toolbar** | Mini toolbar on text selection |
+| **Image toolbar** | Alignment and size controls for selected images |
+| **Table toolbar** | Row, column and header controls |
+| **Toolbar** | Choose visible buttons; hidden ones move to the More menu, with **Show all** |
+| **Editor Typography** | Base font of the editor |
 
 ### Quick Settings
-Open **More → Quick Settings** in the title bar for common editor controls:
-
-| Control | Description |
-|---|---|
-| **Minimap** | Show or hide the document overview |
-| **Line counter** | Show the total line count in the status bar |
-| **Line gutter** | Show or hide line numbers beside the editor |
-| **Keyboard indicators** | Show CAPS, NUM and INS states in the footer |
-| **Word count** | Show the word count in the status bar |
-| **Floating toolbar** | Show or hide the toolbar that appears with selected text |
-
+Open **More → Quick Settings** in the title bar for the common editor toggles (minimap, line counter, gutter, keyboard indicators, word count and floating toolbar).
 
 ---
 
-### Security
+## FLOATING NOTES
+
 | Setting | Description |
 |---|---|
-| **Unlock method** | Password or 4 to 8 digit PIN |
-| **Master password** | Set/change secret (current required) |
-| **Recovery code** | One-time code, hint, regenerate |
-| **Auto-lock timeout** | 1 min to 24 hours (0=disabled) |
-| **Privacy shield** | Screen shield when hidden |
+| **Restore floating notes on startup** | Reopens the desktop notes that were active on close |
+| **Floating notes as desktop widgets** | Hides floating notes from the taskbar |
+| **Floating notes session lock action** | **Hide while locked** or **Keep visible with an opaque, blurred layer** |
+| **Global floating notes shortcut** | Hotkey to create a floating note (default `Alt+Shift+F`), with restore and clear |
+| **Default note color** | A fixed colour or **Random (Random)** |
+| **Default opacity** | Window opacity for new notes |
+| **Pin by default** | New notes stay always on top |
+| **Default zoom** | Initial zoom level |
+| **Default window size** | Compact (280 × 300), Standard (320 × 360) or Large (400 × 450) |
 
 ---
 
-### Editor
+## SECURITY
+
 | Setting | Description |
 |---|---|
-| **Editor typography** | Base font of the editor |
-| **Floating toolbar** | Mini toolbar on text selection (default on) |
-| **Toolbar buttons** | Choose visible buttons; hidden ones live in the More menu |
-| **Keyboard indicators** | Show CAPS, NUM and INS status indicators in the editor footer |
+| **Unlock method** | Password or PIN (4 to 8 digits) |
+| **Password** | Current and new secret with confirmation; **Save password** / **Save PIN**, **Delete password** and **Lock now** |
+| **Recovery code** | **Generate recovery code** / **Regenerate code**, plus an optional hint shown at login |
+| **Auto-lock on inactivity** | Never, 1, 5, 15, 30 minutes, 1, 2, 4, 8, 12 or 24 hours |
+| **Access log** | History of locks and unlocks |
+| **Privacy shield** | Screen shield while the app is hidden |
 
 ---
 
-### Floating Notes
+## BACKUP & DATA
+
 | Setting | Description |
 |---|---|
-| **Global shortcut** | Configurable global hotkey (default: `Alt+Shift+F`) to create a floating note anywhere |
-| **Default color** | Choose from 10 colors (including Cyber Red) or Random for new floating notes |
-| **Default opacity** | Window opacity for newly spawned notes (20%–100%) |
-| **Pin by default** | Keep new floating notes always on top |
-| **Default zoom** | Initial zoom level (70%–150%) |
-| **Default window size** | Compact (240×260), Normal (280×320), Wide (360×300), or Large (420×460) |
-| **Restore on startup** | Automatically reload open floating notes when CyberNotes launches |
-| **Taskbar visibility** | Hide floating notes from the Windows taskbar |
+| **Backups** | Automatic copies with **Frequency** (every 6 or 12 hours, daily or weekly), **Copies kept**, **Last backup**, **Back up now**, **Restore…** and **Backups folder** (default or custom, **Open folder**, **Change…**, **Use default**) |
+| **Local Storage** | Application data folder and database size, with **Open folder** |
+| **Danger Zone** | **Reset to factory defaults** (settings only) and **Delete all data** (notes, folders, floating notes, images, statistics and password; automatic backups are kept) |
 
 ---
 
-### Statistics
+## STATISTICS
+
 | Setting | Description |
 |---|---|
-| **Count statistics** | Local opens and active days (default on) |
-| **Show statistics** | Calculate on demand |
-| **Reset statistics** | Delete history with confirmation |
+| **Count statistics** | Local opens and active days (on by default) |
+| **Show statistics** | Cards for Created, Words, Folders, Floating, Images, Streak, Unlocks, Average and New (7 days), calculated on demand |
+| **Reset statistics** | Deletes the usage history after confirmation |
 
 ---
-
-### Caps Lock
-| Setting | Description |
-|---|---|
-| **Auto-unlock on inactivity** | Turns Caps Lock off after keyboard inactivity in the editor; choose a delay from 5 seconds to 24 hours |
-| **Title-bar status** | Shows the active state and countdown/progress; a dismissible notice appears after automatic shutoff |
-| **Sound preset** | Off, Click, Beep, Chime, Glitch |
-| **Sound scope** | App-only or Global |
-
----
-
-### System
-| Setting | Description |
-|---|---|
-| **Toggle hotkey** | Global shortcut (default: Alt+Shift+N, with restore and validation; see Keyboard Shortcuts) |
-| **Close to tray** | Close button minimizes to tray |
-| **Minimize to tray** | Minimize button hides to tray |
-| **Auto-start** | Launch with Windows |
-| **Window bounds** | Saved position/size |
-| **Open note IDs** | Session restore tabs |
-
----
-
-## Data Management
-
-Export, import and automatic backups are documented in [Backup](Backup). The database itself is described below.
 
 ## Database
 
-### Storage
 - better-sqlite3 (SQLite with WAL journaling)
-- Single database file: `cybernotes.db`
-- Location: `%APPDATA%\CyberNotes\`
+- Single database file `cybernotes.db` in `%APPDATA%\CyberNotes\`
+- WAL persists every write automatically; list queries omit content HTML and full content loads only when a note is opened
+- Images live in `%APPDATA%\CyberNotes\images\` and the first image is used as thumbnail
 
-### Performance
-- WAL journaling persists every write automatically (no manual flush)
-- Minimizes disk I/O
-- Lightweight list queries (no content HTML)
-- Full content loaded only on open
-
-### Images
-- Stored in `%APPDATA%\CyberNotes\images\`
-- Referenced in note content
-- Thumbnail extraction from first image
-
----
-
-## Reset
-
-### Factory Reset
-Reset all settings to defaults:
-1. Go to Settings → System
-2. Click **Factory Reset**
-3. Confirm the reset
-
-> ⚠️ This clears all settings. Notes are preserved unless explicitly deleted.
-
----
-
-## Danger Zone
-
-### Delete All Data
-Permanently delete all data (Settings → Backup & Data → Danger Zone):
-1. Click **Delete all**
-2. Confirm the warning dialog
-
-> ⚠️ Deletes notes, folders, sticky notes, images, statistics, and settings, including the access password. Automatic backups are kept. This cannot be undone.
+Export, import and backup retention are documented in [Backup](Backup).

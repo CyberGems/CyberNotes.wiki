@@ -12,12 +12,12 @@ Estos atajos funcionan en todo el sistema, independientemente de la aplicación 
 
 | Atajo | Acción | Configurable |
 |---|---|---|
-| `Alt+Shift+N` | Muestra u oculta la ventana de CyberNotes | Sí (Configuración → Sistema) |
+| `Alt+Shift+N` | Muestra u oculta la ventana de CyberNotes | Sí (Configuración → General) |
 | `Alt+Shift+F` | Crea una nota flotante nueva | Sí (Configuración → Notas flotantes) |
 
 ### Personalizar el atajo global
 1. Abre **Configuración** (icono del engranaje en la barra lateral o desde el menú de la barra de título).
-2. Ve a la sección **General** / **Sistema**.
+2. Ve a **General → Atajo global de ventana**.
 3. Haz clic en el campo **Atajo global de ventana**.
 4. Pulsa la combinación que quieras. Debe incluir `Ctrl`, `Alt` o `Win`; `Shift` solo se acepta con teclas no imprimibles (F1–F12, flechas, etc.). Los modificadores mantenidos se muestran en vivo mientras pulsas.
 5. El atajo se actualiza al instante. Usa el botón de restaurar para volver a `Alt+Shift+N`, el de borrar (o `Retroceso`) para desactivarlo y `Esc` para cancelar la captura.

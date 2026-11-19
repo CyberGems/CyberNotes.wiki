@@ -2,149 +2,109 @@
 
 # Configuración
 
-CyberNotes ofrece numerosas opciones de configuración desde la ventana de Configuración.
+CyberNotes agrupa sus opciones en seis pestañas de la ventana de Configuración: `GENERAL`, `APARIENCIA`, `NOTAS FLOTANTES`, `SEGURIDAD`, `RESPALDO Y DATOS` y `ESTADÍSTICAS`.
 
 ---
 
-## Categorías de configuración
+## GENERAL
 
-### General
 | Opción | Descripción |
 |---|---|
-| **Tema** | CyberNotes, Gray, Light |
-| **Intensidad del color** | 0–100 % |
-| **Idioma** | Inglés / Español |
-| **Nombre para el saludo** | Nombre usado en los saludos según la hora |
-| **Fondo personalizado** | Ruta de la imagen de fondo |
-| **Desenfoque de cristal** | 0–40 px |
-| **Opacidad de la superposición** | 0–95 % |
-| **Guardado automático** | Activa o desactiva el guardado automático |
-| **Buscar actualizaciones automáticamente** | Comprueba las actualizaciones al iniciar |
-| **Recordar la última nota** | Restaura la última nota abierta |
-| **Recomendaciones de la suite** | Franja «Acerca de» y entrada en el menú de la bandeja |
+| **Idioma de la interfaz** | Español / English, se aplica al instante |
+| **Nombre para saludos** | Nombre usado en los saludos de CyberNotes (`Tu nombre`) |
+| **Cerrar a la bandeja de sistema** | Al pulsar X la app sigue activa en la bandeja |
+| **Minimizar a la bandeja de sistema** | Al minimizar, oculta la ventana de la barra de tareas |
+| **Mantener visible en la bandeja del sistema** | Mantiene visible el icono de la bandeja (lo oculta al desactivarse) |
+| **Recomendaciones de la suite** | Franja en Acerca de y entrada en el menú de la bandeja |
+| **Iniciar con Windows (minimizado)** | Se abre en la bandeja al arrancar Windows |
+| **Atajo global de ventana** | Atajo para mostrar/ocultar (por defecto `Alt+Shift+N`), con restaurar y limpiar |
+| **Restaurar sesión de pestañas** | Reabre todas las pestañas y la nota activa de la sesión anterior |
+| **Autoguardado** | Guarda mientras escribes; si se desactiva, usa el botón Guardar |
+| **Desactivar Bloq Mayús por inactividad** | Desactiva Bloq Mayús tras un periodo ajustable de inactividad del teclado, con **Tiempo de inactividad**, **Sonido de Bloq Mayús** (Silenciar, Click Mecánico, Chirp Cyber-Beep, Chime Digital, Blip de Glitch), **Escuchar** y **Ámbito del sonido** (solo dentro de la app o global) |
+| **Avisos omitidos** | Recuento de avisos descartados con **Restaurar avisos** |
+| **Diccionario personal** | Palabras añadidas al corrector ortográfico |
+
+## APARIENCIA
+
+| Opción | Descripción |
+|---|---|
+| **Tema** | CyberNotes, Gris, Claro |
+| **Intensidad de color** | 0–100 % para los temas con color (no aplica a Gris ni Claro) |
+| **Fondo personalizado** | Imagen de fondo con **Cambiar imagen** |
+| **Efecto Glass (Desenfoque)** | 0–40 px |
+| **Opacidad del Overlay** | 0–95 % |
+| **Ancho de pestañas** | Normal o Ancho (+30 %) |
+| **Mostrar contador de líneas** | Línea y columna actuales |
+| **Líneas numeradas (gutter)** | Numeración a la izquierda |
+| **Guías de continuación de línea** | Marca los renglones de continuación en el gutter |
+| **Minimapa** | Vista general del documento |
+| **Contador de palabras** | Palabras, caracteres y tiempo de lectura en la barra de estado |
+| **Indicadores de teclado** | CAPS, NUM e INS en el pie del editor |
+| **Barra flotante de texto** | Mini barra al seleccionar texto |
+| **Barra de imagen** | Controles de alineación y tamaño al seleccionar una imagen |
+| **Barra de tablas** | Controles de filas, columnas y encabezados |
+| **Barra de herramientas** | Elige los botones visibles; los ocultos pasan al menú Más, con **Mostrar todos** |
+| **Tipografía del Editor** | Fuente base del editor |
 
 ### Configuración rápida
-Abre **Más → Configuración rápida** en la barra de título para los controles habituales del editor:
-
-| Control | Descripción |
-|---|---|
-| **Minimap** | Muestra u oculta la vista general del documento |
-| **Contador de líneas** | Muestra el total de líneas en la barra de estado |
-| **Columna de números** | Muestra u oculta la numeración junto al editor |
-| **Indicadores de teclado** | Muestra los estados CAPS, NUM e INS en el pie |
-| **Recuento de palabras** | Muestra el recuento de palabras en la barra de estado |
-| **Barra flotante** | Muestra u oculta la barra que aparece al seleccionar texto |
-
+Abre **Más → Configuración rápida** en la barra de título para los controles habituales del editor (minimapa, contador de líneas, gutter, indicadores de teclado, recuento de palabras y barra flotante).
 
 ---
 
-### Seguridad
+## NOTAS FLOTANTES
+
 | Opción | Descripción |
 |---|---|
-| **Método de desbloqueo** | Contraseña o PIN de 4 a 8 dígitos |
-| **Contraseña maestra** | Establece o cambia el secreto (se pide el actual) |
-| **Código de recuperación** | Código de un solo uso, pista y regeneración |
-| **Tiempo de bloqueo automático** | De 1 min a 24 h (0 = desactivado) |
-| **Escudo de privacidad** | Escudo de pantalla al ocultar la aplicación |
+| **Restaurar notas flotantes al iniciar** | Reabre en el escritorio las notas activas al cerrar |
+| **Notas flotantes en modo widget** | Oculta las notas flotantes de la barra de tareas |
+| **Bloqueo de notas flotantes** | **Ocultar mientras esté bloqueado** o **Mantener visibles con una capa opaca desenfocada** |
+| **Atajo global de notas flotantes** | Atajo para crear una nota flotante (por defecto `Alt+Shift+F`), con restaurar y limpiar |
+| **Color predeterminado** | Un color fijo o **Aleatorio (Random)** |
+| **Opacidad predeterminada** | Opacidad de las notas nuevas |
+| **Anclar por defecto** | Las notas nuevas quedan siempre encima |
+| **Zoom predeterminado** | Nivel de zoom inicial |
+| **Tamaño predeterminado** | Compacto (280 × 300), Estándar (320 × 360) o Amplio (400 × 450) |
 
 ---
 
-### Editor
+## SEGURIDAD
+
 | Opción | Descripción |
 |---|---|
-| **Tipografía del editor** | Fuente base del editor |
-| **Barra flotante** | Mini barra al seleccionar texto (activada por defecto) |
-| **Botones de la barra** | Elige los botones visibles; los ocultos pasan al menú Más |
-| **Indicadores de teclado** | Muestra CAPS, NUM e INS en el pie del editor |
+| **Método de desbloqueo** | Contraseña o PIN (4 a 8 dígitos) |
+| **Contraseña** | Secreto actual y nuevo con confirmación; **Guardar contraseña** / **Guardar PIN**, **Eliminar contraseña** y **Bloquear ahora** |
+| **Código de recuperación** | **Generar código de recuperación** / **Regenerar código**, con pista opcional visible en el inicio |
+| **Auto-bloqueo por inactividad** | Nunca, 1, 5, 15, 30 minutos, 1, 2, 4, 8, 12 o 24 horas |
+| **Registro de accesos** | Historial de bloqueos y desbloqueos |
+| **Escudo de privacidad** | Escudo de pantalla mientras la app está oculta |
 
 ---
 
-### Notas flotantes
+## RESPALDO Y DATOS
+
 | Opción | Descripción |
 |---|---|
-| **Atajo global** | Atajo global configurable (por defecto: `Alt+Shift+F`) para crear una nota flotante desde cualquier aplicación |
-| **Color por defecto** | Elige entre 10 colores (incluido Cyber Red) o Aleatorio para las notas nuevas |
-| **Opacidad por defecto** | Opacidad de la ventana de las notas recién creadas (20 %–100 %) |
-| **Fijar por defecto** | Mantiene las notas flotantes nuevas siempre encima |
-| **Zoom por defecto** | Nivel de zoom inicial (70 %–150 %) |
-| **Tamaño de ventana por defecto** | Compacta (240×260), Normal (280×320), Ancha (360×300) o Grande (420×460) |
-| **Restaurar al iniciar** | Vuelve a abrir las notas flotantes al arrancar CyberNotes |
-| **Visibilidad en la barra de tareas** | Oculta las notas flotantes de la barra de tareas de Windows |
+| **Respaldos** | Copias automáticas con **Frecuencia** (cada 6 o 12 horas, diaria o semanal), **Copias conservadas**, **Último respaldo**, **Respaldar ahora**, **Restaurar…** y **Carpeta de respaldos** (predeterminada o personalizada, **Abrir carpeta**, **Cambiar…**, **Predeterminada**) |
+| **Almacenamiento local** | Carpeta de datos de la aplicación y tamaño de la base de datos, con **Abrir carpeta** |
+| **Zona de peligro** | **Restablecer a valores de fábrica** (solo ajustes) y **Borrar todos los datos** (notas, carpetas, notas flotantes, imágenes, estadísticas y contraseña; los respaldos automáticos se conservan) |
 
 ---
 
-### Estadísticas
+## ESTADÍSTICAS
+
 | Opción | Descripción |
 |---|---|
-| **Contar estadísticas** | Aperturas y días activos en local (activado por defecto) |
-| **Mostrar estadísticas** | Calcula bajo demanda |
-| **Reiniciar estadísticas** | Borra el historial con confirmación |
+| **Contar estadísticas** | Aperturas locales y días activos (activado por defecto) |
+| **Mostrar estadísticas** | Tarjetas de Creadas, Palabras, Carpetas, Flotantes, Imágenes, Racha, Desbloqueos, Promedio y Nuevas (7 días), calculadas a demanda |
+| **Restablecer estadísticas** | Borra el historial de uso tras confirmar |
 
 ---
-
-### Bloq Mayús
-| Opción | Descripción |
-|---|---|
-| **Desactivar por inactividad** | Apaga Bloq Mayús tras un período sin teclear en el editor; elige un retardo de 5 segundos a 24 horas |
-| **Estado en la barra de título** | Muestra el estado y la cuenta atrás o el progreso; tras la desactivación aparece un aviso que se puede cerrar |
-| **Preset de sonido** | Off, Click, Beep, Chime, Glitch |
-| **Alcance del sonido** | Solo aplicación o Global |
-
----
-
-### Sistema
-| Opción | Descripción |
-|---|---|
-| **Atajo de mostrar/ocultar** | Atajo global (por defecto Alt+Shift+N, con restauración y validación; consulta Atajos de teclado) |
-| **Cerrar a la bandeja** | El botón de cerrar minimiza a la bandeja |
-| **Minimizar a la bandeja** | El botón de minimizar oculta en la bandeja |
-| **Inicio automático** | Arranca con Windows |
-| **Límites de la ventana** | Posición y tamaño guardados |
-| **IDs de notas abiertas** | Pestañas de restauración de sesión |
-
----
-
-## Gestión de datos
-
-La exportación, la importación y las copias automáticas están documentadas en [Copias de seguridad](Backup-es). La base de datos se describe a continuación.
 
 ## Base de datos
 
-### Almacenamiento
-- better-sqlite3 (SQLite con journaling WAL)
-- Un único archivo de base de datos: `cybernotes.db`
-- Ubicación: `%APPDATA%\CyberNotes\`
+- better-sqlite3 (SQLite con diario WAL)
+- Un único archivo `cybernotes.db` en `%APPDATA%\CyberNotes\`
+- WAL guarda cada escritura automáticamente; las consultas de lista omiten el HTML del contenido y el contenido completo se carga solo al abrir una nota
+- Las imágenes viven en `%APPDATA%\CyberNotes\images\` y la primera imagen se usa como miniatura
 
-### Rendimiento
-- El journaling WAL conserva cada escritura automáticamente (sin volcado manual)
-- Minimiza las operaciones de disco
-- Consultas ligeras para la lista (sin el HTML del contenido)
-- El contenido completo se carga solo al abrir la nota
-
-### Imágenes
-- Guardadas en `%APPDATA%\CyberNotes\images\`
-- Referenciadas desde el contenido de la nota
-- Miniatura extraída de la primera imagen
-
----
-
-## Reinicio
-
-### Restablecimiento de fábrica
-Restablece todos los ajustes a sus valores por defecto:
-1. Ve a Configuración → Sistema
-2. Haz clic en **Restablecimiento de fábrica**
-3. Confirma el restablecimiento
-
-> ⚠️ Esto borra todos los ajustes. Las notas se conservan salvo que las elimines expresamente.
-
----
-
-## Zona de peligro
-
-### Eliminar todos los datos
-Elimina permanentemente todos los datos (Configuración → Copias y datos → Zona de peligro):
-1. Haz clic en **Eliminar todo**
-2. Confirma el aviso
-
-> ⚠️ Elimina notas, carpetas, notas adhesivas, imágenes, estadísticas y ajustes, incluida la contraseña de acceso. Las copias automáticas se conservan. No se puede deshacer.
+La exportación, importación y retención de respaldos se documentan en [Respaldo](Backup-es).
