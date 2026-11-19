@@ -125,21 +125,7 @@ CyberNotes puede abrirse automáticamente al iniciar sesión:
 
 ## Bandeja del sistema
 
-### Funciones de la bandeja
-- Minimizar a la bandeja
-- Cerrar a la bandeja
-- Menú emergente HTML personalizado
-- Posicionamiento adaptable a DPI
-
-### Menú de la bandeja
-Haz clic derecho en el icono de la bandeja para ver:
-| Acción | Descripción |
-|---|---|
-| **Mostrar/ocultar** | Muestra u oculta la ventana de notas |
-| **Nueva nota** | Crea una nota nueva |
-| **Configuración** | Abre la configuración |
-| **Acerca de** | Muestra el diálogo Acerca de |
-| **Salir** | Cierra CyberNotes |
+Consulta [Bandeja del sistema](System-Tray-es) para el menú completo, el panel de ayuda y el comportamiento de la bandeja.
 
 ---
 

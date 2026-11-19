@@ -125,21 +125,7 @@ CyberNotes can launch automatically when you sign in:
 
 ## System Tray
 
-### Tray Features
-- Minimize to tray
-- Close to tray
-- Custom HTML popup menu
-- DPI-aware positioning
-
-### Tray Menu
-Right-click the tray icon for:
-| Action | Description |
-|---|---|
-| **Show/Hide** | Toggle notes window |
-| **New Note** | Create a new note |
-| **Settings** | Open settings |
-| **About** | Show about dialog |
-| **Exit** | Close CyberNotes |
+See [System Tray](System-Tray) for the full menu, the help flyout and the tray behaviour.
 
 ---
 
