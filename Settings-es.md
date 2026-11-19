@@ -106,40 +106,7 @@ Abre **Más → Configuración rápida** en la barra de título para los control
 
 ## Gestión de datos
 
-### Exportar
-Exporta tus notas:
-| Formato | Descripción |
-|---|---|
-| **Markdown** | Texto plano con formato Markdown |
-| **HTML** | Documento HTML con estilos |
-| **JSON** | Copia completa con todos los metadatos |
-
-### Importar
-Restaura desde una copia de seguridad:
-1. Ve a Configuración → Copias y datos → **Importar**
-2. Selecciona el archivo JSON de la copia
-3. Se crea automáticamente una copia de seguridad antes de importar
-4. Se restauran las notas
-
-### Ubicación de la exportación
-- Elige cualquier carpeta de destino
-- La copia incluye todas las carpetas y notas
-- Las imágenes se incluyen en la copia JSON
-
-### Copias de seguridad automáticas
-Copias programadas que se crean en segundo plano (Configuración → Copias y datos):
-
-| Opción | Valores |
-|---|---|
-| **Copia automática** | Activada por defecto |
-| **Frecuencia** | Cada 6 horas, 12 horas, diaria (por defecto) o semanal |
-| **Copias conservadas** | 1, 3 (por defecto), 5 o 7; las más antiguas se eliminan solas |
-| **Carpeta de copias** | Cualquier carpeta (por defecto, dentro de la carpeta de datos de CyberNotes) |
-
-- Cada copia es un único archivo JSON portable que incluye juntos la base de datos y las imágenes
-- Usa **Copiar ahora** para crear una copia al momento y **Restaurar…** para recuperar una desde la aplicación
-
----
+La exportación, la importación y las copias automáticas están documentadas en [Copias de seguridad](Backup-es). La base de datos se describe a continuación.
 
 ## Base de datos
 

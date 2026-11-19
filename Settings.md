@@ -106,40 +106,7 @@ Open **More → Quick Settings** in the title bar for common editor controls:
 
 ## Data Management
 
-### Export
-Export your notes:
-| Format | Description |
-|---|---|
-| **Markdown** | Plain text with markdown formatting |
-| **HTML** | Styled HTML document |
-| **JSON** | Full backup with all metadata |
-
-### Import
-Restore from backup:
-1. Go to Settings → Backup & Data → **Import**
-2. Select JSON backup file
-3. Automatic safety backup created before import
-4. Notes are restored
-
-### Export Location
-- Choose any save location
-- Backup includes all folders and notes
-- Images included in JSON backup
-
-### Automatic Backups
-Scheduled copies created in the background (Settings → Backup & Data):
-
-| Setting | Options |
-|---|---|
-| **Automatic backup** | On by default |
-| **Frequency** | Every 6 hours, 12 hours, daily (default) or weekly |
-| **Copies kept** | 1, 3 (default), 5 or 7; the oldest ones are deleted automatically |
-| **Backups folder** | Any folder (default: inside the CyberNotes data folder) |
-
-- Each backup is a single portable JSON file that carries the database and the images together
-- Use **Back up now** to create a copy immediately and **Restore…** to recover a backup from inside the app
-
----
+Export, import and automatic backups are documented in [Backup](Backup). The database itself is described below.
 
 ## Database
 

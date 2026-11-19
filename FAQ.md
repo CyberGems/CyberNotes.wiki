@@ -97,13 +97,13 @@ Yes. Full English and Spanish UI with instant switching.
 ## Data
 
 ### Can I export notes?
-Yes. Export as Markdown, HTML, or JSON backup.
+Yes. Export as Markdown, HTML, or JSON backup. See [Backup](Backup).
 
 ### Can I import notes?
-Yes. Import from JSON backup. A safety backup is created automatically before import.
+Yes. Import from JSON backup. A safety backup is created automatically before import. See [Backup](Backup).
 
 ### How do I backup my data?
-Export to JSON for a full backup including all notes, folders, metadata, and images. CyberNotes can also create automatic backups on a schedule you choose: each copy is a single portable file with the database and images, kept in a folder of your choice with the last 1 to 7 copies. Restore any of them from Settings → Backup & Data.
+Export to JSON for a full backup including all notes, folders, metadata, and images. CyberNotes can also create automatic backups on a schedule you choose: each copy is a single portable file with the database and images, kept in a folder of your choice with the last 1 to 7 copies. Restore any of them from Settings → Backup & Data. See [Backup](Backup) for all the options.
 
 ### Can I delete everything at once?
 Yes. Settings → Backup & Data has a Danger Zone action that permanently deletes notes, folders, sticky notes, images, statistics, and settings, including the access password. Automatic backups are kept. This cannot be undone.

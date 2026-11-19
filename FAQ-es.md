@@ -97,13 +97,13 @@ Sí. Interfaz completa en inglés y español con cambio instantáneo.
 ## Datos
 
 ### ¿Puedo exportar las notas?
-Sí. Exporta en Markdown, HTML o como copia de seguridad JSON.
+Sí. Exporta en Markdown, HTML o como copia de seguridad JSON. Consulta [Copias de seguridad](Backup-es).
 
 ### ¿Puedo importar notas?
-Sí. Importa desde una copia de seguridad JSON. Antes de importar se crea automáticamente una copia de seguridad.
+Sí. Importa desde una copia de seguridad JSON. Antes de importar se crea automáticamente una copia de seguridad. Consulta [Copias de seguridad](Backup-es).
 
 ### ¿Cómo hago una copia de seguridad de mis datos?
-Exporta a JSON para una copia completa con todas las notas, carpetas, metadatos e imágenes. CyberNotes también puede crear copias automáticas con la periodicidad que elijas: cada copia es un único archivo portable con la base de datos y las imágenes, guardado en la carpeta que decidas y conservando entre 1 y 7 copias. Restaura cualquiera desde Configuración → Copias y datos.
+Exporta a JSON para una copia completa con todas las notas, carpetas, metadatos e imágenes. CyberNotes también puede crear copias automáticas con la periodicidad que elijas: cada copia es un único archivo portable con la base de datos y las imágenes, guardado en la carpeta que decidas y conservando entre 1 y 7 copias. Restaura cualquiera desde Configuración → Copias y datos. Consulta [Copias de seguridad](Backup-es) para todas las opciones.
 
 ### ¿Puedo borrarlo todo de una vez?
 Sí. Configuración → Copias y datos incluye una acción en la Zona de peligro que elimina permanentemente notas, carpetas, notas adhesivas, imágenes, estadísticas y ajustes, incluida la contraseña de acceso. Las copias automáticas se conservan. No se puede deshacer.
