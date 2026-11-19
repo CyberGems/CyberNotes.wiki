@@ -18,8 +18,10 @@ La exportación JSON es la que conviene conservar como copia: incluye todas las 
 
 1. Ve a Configuración → Respaldo y Datos → **Importar**
 2. Selecciona el archivo de copia JSON
-3. Se crea automáticamente una copia de seguridad antes de importar
-4. Las notas se restauran
+3. Se guarda una instantánea de la base de datos actual antes de importar
+4. Las notas y carpetas del archivo se **fusionan** con tu biblioteca; las notas existentes se conservan
+
+Para reemplazar la biblioteca con una copia en lugar de fusionarla, usa **Restaurar…** en la lista de copias automáticas.
 
 ## Copias automáticas
 

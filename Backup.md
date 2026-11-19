@@ -18,8 +18,10 @@ The JSON export is the one to keep as a backup: it carries all folders and notes
 
 1. Go to Settings → Backup & Data → **Import**
 2. Select the JSON backup file
-3. A safety backup is created automatically before the import
-4. The notes are restored
+3. A snapshot of the current database is saved before the import
+4. The notes and folders in the file are **merged** into your library; existing notes are kept
+
+To replace the library with a backup instead of merging, use **Restore…** in the automatic backups list.
 
 ## Automatic backups
 
