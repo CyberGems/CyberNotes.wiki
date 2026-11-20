@@ -110,8 +110,8 @@ Vigila el estado de Bloq Mayús en el editor y puede:
 ### Almacenamiento
 - Base de datos SQLite (better-sqlite3) guardada en local
 - Imágenes en los datos locales de la aplicación
-- Sin transmisión a la nube
-- Sin comunicación con servidores
+- Sin transmisión de tus notas a la nube
+- Las comprobaciones automáticas de actualizaciones contactan con GitHub; no se envían notas ni ajustes
 
 ### Qué permanece en local
 | Dato | Ubicación |
@@ -120,3 +120,8 @@ Vigila el estado de Bloq Mayús en el editor y puede:
 | **Imágenes** | `%APPDATA%\CyberNotes\images\` |
 | **Configuración** | Tabla de configuración de SQLite |
 | **Hash de la contraseña** | Tabla de configuración de SQLite |
+
+### Política de privacidad
+
+La declaración completa de la app, con la lista de conexiones automáticas y cómo desactivarlas, está en [PRIVACY.es.md](https://github.com/CyberGems/CyberNotes/blob/main/PRIVACY.es.md). La declaración general de la suite está en [cybergems.org/es/privacy](https://cybergems.org/es/privacy).
+
