@@ -48,6 +48,7 @@ CyberNotes permanece en el área de notificación. El icono de la bandeja abre u
 
 ## Configuración relacionada
 
+- La información emergente del icono muestra el atajo de alternancia, por ejemplo `CyberNotes · Alt+Shift+N`, o solo `CyberNotes` cuando el atajo está desactivado. La versión se queda en la cabecera del menú, nunca en la información emergente.
 - **Atajo de alternancia** (Alt+Shift+N por defecto) muestra u oculta CyberNotes. Consulta [Atajos de teclado](Keyboard-Shortcuts-es).
 - **Inicio automático** lanza la app con Windows.
 - **Recomendaciones del suite** controlan la franja de Acerca de y la entrada del menú de la bandeja. Consulta [Configuración](Settings-es).

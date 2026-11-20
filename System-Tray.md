@@ -48,6 +48,7 @@ CyberNotes stays in the notification area. The tray icon opens a custom HTML pop
 
 ## Related Settings
 
+- The icon tooltip shows the toggle hotkey, for example `CyberNotes · Alt+Shift+N`, or just `CyberNotes` when the hotkey is disabled. The version stays in the menu header, never in the tooltip.
 - **Toggle hotkey** (default `Alt+Shift+N`) shows or hides CyberNotes. See [Keyboard Shortcuts](Keyboard-Shortcuts).
 - **Auto-start** launches the app with Windows.
 - **Suite recommendations** control the About strip and the tray menu entry. See [Settings](Settings).
