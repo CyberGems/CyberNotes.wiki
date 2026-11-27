@@ -6,6 +6,8 @@ Referencia completa de todos los atajos de teclado y patrones de navegación de 
 
 ---
 
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos globales que funcionan desde cualquier aplicación, salvo las que ya conoces de Windows: **Ctrl+Mayús+N** para una carpeta nueva, **Ctrl+Mayús+Inicio** y **Ctrl+Mayús+Fin** para seleccionar hasta el principio o el final de una nota, **Ctrl+Mayús+Z** para rehacer y **Mayús+Tab** para reducir la sangría.
+
 ## Atajos globales
 
 Estos atajos funcionan en todo el sistema, independientemente de la aplicación que tenga el foco:

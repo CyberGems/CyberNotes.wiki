@@ -6,6 +6,8 @@ Complete reference guide for all CyberNotes keyboard shortcuts and navigation pa
 
 ---
 
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the ones you already know from Windows: **Ctrl+Shift+N** for a new folder, **Ctrl+Shift+Home** and **Ctrl+Shift+End** to select to the start or the end of a note, **Ctrl+Shift+Z** to redo, and **Shift+Tab** to outdent.
+
 ## Global Shortcuts
 
 These system-wide shortcuts work regardless of which application currently has focus:
