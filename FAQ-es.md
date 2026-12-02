@@ -83,6 +83,10 @@ Puede desactivar Bloq Mayús tras un período ajustable de inactividad del tecla
 - Gray
 - Light
 
+### ¿Puedo cambiar el color de acento?
+
+Sí. **Configuración → Apariencia → Color de acento** ofrece diez colores, incluidos **Original (cian)**, el predeterminado, e **Índigo**, el antiguo original. La selección se aplica a CyberNotes y Claro y se guarda al reiniciar. Gris permanece neutro y conserva tu selección para los otros temas. Consulta [Color de acento](Customization-es#color-de-acento) para ver la lista completa.
+
 ### ¿Puedo usar un fondo personalizado?
 Sí. Establece un fondo propio en Configuración → Apariencia.
 

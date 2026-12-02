@@ -29,6 +29,7 @@ CyberNotes agrupa sus opciones en seis pestañas de la ventana de Configuración
 | Opción | Descripción |
 |---|---|
 | **Tema** | CyberNotes, Gris, Claro |
+| **Color de acento** | Original (cian), Índigo, Rosa, Verde, Naranja, Violeta, Azul, Rojo, Menta y Ámbar. Se aplica a CyberNotes y Claro; Gris permanece neutro. Se guarda al reiniciar. |
 | **Intensidad de color** | 0–100 % para los temas con color (no aplica a Gris ni Claro) |
 | **Fondo personalizado** | Imagen de fondo con **Cambiar imagen** |
 | **Efecto Glass (Desenfoque)** | 0–40 px |

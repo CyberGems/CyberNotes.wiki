@@ -2,7 +2,7 @@
 
 # Personalización
 
-CyberNotes ofrece una personalización amplia: 3 temas visuales, efectos de cristal, fondos y escala de la interfaz.
+CyberNotes ofrece una personalización amplia: 3 temas visuales, 10 colores de acento, efectos de cristal, fondos y escala de la interfaz.
 
 ---
 
@@ -14,6 +14,23 @@ CyberNotes ofrece una personalización amplia: 3 temas visuales, efectos de cris
 | **CyberNotes** | Tema oscuro predeterminado con un color de acento |
 | **Gray** | Tema en escala de grises refinada, sin color |
 | **Light** | Tema claro con un color de acento |
+
+### Color de acento
+
+Abre **Configuración → Apariencia → Color de acento** para elegir una de estas diez opciones:
+
+- **Original (cian)**: el acento predeterminado, alineado con la suite y el icono de la app.
+- **Índigo**: el antiguo violeta original de CyberNotes.
+- **Rosa**
+- **Verde**
+- **Naranja**
+- **Violeta**
+- **Azul**
+- **Rojo**
+- **Menta**
+- **Ámbar**
+
+El acento se aplica al instante a los temas **CyberNotes** y **Claro**, con tonos adaptados a cada tema. El tema **Gris** conserva su paleta neutra y desactiva el selector; tu elección se mantiene al volver a otro tema. La selección se guarda al reiniciar y se utiliza en la pantalla de inicio y el menú de la bandeja.
 
 ### Intensidad del color
 Ajusta la viveza del color en el tema con color:

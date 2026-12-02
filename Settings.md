@@ -29,6 +29,7 @@ CyberNotes groups its options in six tabs of the Settings modal: `GENERAL`, `APP
 | Setting | Description |
 |---|---|
 | **Theme** | CyberNotes, Gray, Light |
+| **Accent color** | Original (cyan), Indigo, Pink, Green, Orange, Violet, Blue, Red, Mint, Amber. Applies to CyberNotes and Light; Gray stays neutral. Saved across restarts. |
 | **Color Intensity** | 0–100 % for themes with colour (not applicable to Gray or Light) |
 | **Custom Background** | Background image with **Change image** |
 | **Glass Blur Effect** | 0–40 px |

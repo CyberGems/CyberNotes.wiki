@@ -83,6 +83,10 @@ It can turn Caps Lock off after an adjustable period of keyboard inactivity in t
 - Gray
 - Light
 
+### Can I change the accent color?
+
+Yes. **Settings → Appearance → Accent color** offers ten colors, including the default **Original (cyan)** and the former original **Indigo**. The selection applies to CyberNotes and Light and is saved across restarts. Gray stays neutral and preserves your selection for the other themes. See [Accent Color](Customization#accent-color) for the full list.
+
 ### Can I use a custom background?
 Yes. Set a custom wallpaper in Settings → Appearance.
 
