@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberNotes?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Funciones**
 - [Edición](Editing-es)
@@ -29,6 +30,7 @@
 
 **Getting Started**
 - [How Do You Use CyberNotes?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Features**
 - [Editing](Editing)
