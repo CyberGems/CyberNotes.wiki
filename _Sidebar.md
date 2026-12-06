@@ -50,4 +50,6 @@
 
 ---
 
-[Changelog](https://github.com/CyberGems/CyberNotes/releases) · [Donate](https://github.com/CyberGems/CyberNotes#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberNotes)
+<a href="https://cybergems.org/donate"><img src="https://img.shields.io/badge/Donate_%C2%B7_Donar-EA4AAA?style=for-the-badge" alt="Donate / Donar" /></a>
+
+[Changelog](https://github.com/CyberGems/CyberNotes/releases) · [Donate](https://cybergems.org/donate) · [GitHub](https://github.com/CyberGems/CyberNotes)
