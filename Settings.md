@@ -10,7 +10,7 @@ CyberNotes groups its options in six tabs of the Settings modal: `GENERAL`, `APP
 
 | Setting | Description |
 |---|---|
-| **Interface Language** | Español / English, applied immediately |
+| **Interface Language** | English, Español, Deutsch, Français, Italiano or Português (Brasil); applied immediately |
 | **Greeting name** | Name used in CyberNotes greetings (`Your name`) |
 | **Close to system tray** | Pressing X keeps the app running in the tray |
 | **Minimize to system tray** | Minimizing hides the window from the taskbar |

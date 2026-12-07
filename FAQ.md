@@ -93,8 +93,8 @@ Yes. Set a custom wallpaper in Settings → Appearance.
 ### Can I adjust the glass effects?
 Yes. Configure blur intensity (0–40px) and overlay opacity (0–95%).
 
-### Is CyberNotes bilingual?
-Yes. Full English and Spanish UI with instant switching.
+### Is CyberNotes multilingual?
+Yes. Full interface in English, Spanish, German, French, Italian and Portuguese (Brazil), with instant switching.
 
 ---
 

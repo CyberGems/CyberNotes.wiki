@@ -37,8 +37,12 @@ Quickly manage notes, folders, and searches from anywhere within CyberNotes:
 | `Ctrl+D` | Duplicate Note | Duplicates the selected note in the note list (inside the editor, applies strikethrough) |
 | `Ctrl+F` | Search Notes | Highlights and focuses the search input in the sidebar |
 | `Ctrl+S` | Save Note | Manually saves the current note (useful when autosave is disabled) |
-| `Alt+M` | App Menu | Opens the title bar menu (arrows navigate, `Enter` confirms, `Esc` closes) |
+| `Alt+M` | App Menu | Opens the title bar menu (arrows navigate, `Enter` confirms, `Esc` closes). With the editor focused, `Alt+M` opens the character map instead |
 | `F3` | Find in Note | Opens the in-note search bar; `Enter` next match, `Shift+Enter` previous, `Esc` closes |
+| `Alt+V` | Cycle Note Views | Cycles the note-list view. With the editor focused, `Alt+V` opens the video dialog instead |
+| `Alt+E` | Emoji Picker | Opens the emoji selector |
+| `Alt+P` / `Alt+K` / `Alt+X` / `Alt+W` | Export | Exports the current note as PDF / Markdown / plain text / HTML |
+| `Alt+F4` | Close App | Closes CyberNotes, even when the window X is set to minimize to the tray |
 
 ---
 
@@ -104,8 +108,8 @@ Format text and manage editing history inside the editor:
 | `Ctrl+K` | Insert / Edit Link | Opens link dialog for the selected text |
 | `Ctrl+G` | Insert Image | Opens the image picker |
 | `Ctrl+T` | Insert Table | Opens table insert configuration |
-| `Alt+V` | Insert Video | Opens video embed dialog |
-| `Alt+M` | Character Map | Opens special characters map |
+| `Alt+V` | Insert Video | Opens the video embed dialog while the editor has focus |
+| `Alt+M` | Character Map | Opens the special characters map while the editor has focus |
 | `Alt+E` | Emoji Picker | Opens emoji selector modal |
 | `Ctrl+Space` | Clear Formatting | Removes marks and block styles from the selection |
 | `Shift+F3` | Cycle Case | Repeats through sentence case → lowercase → UPPERCASE → Capitalize Each Word → tOGGLE cASE |

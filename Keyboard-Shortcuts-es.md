@@ -37,8 +37,12 @@ Gestiona notas, carpetas y búsquedas desde cualquier punto de CyberNotes:
 | `Ctrl+D` | Duplicar nota | Duplica la nota seleccionada en la lista (dentro del editor, aplica tachado) |
 | `Ctrl+F` | Buscar notas | Resalta y enfoca el campo de búsqueda de la barra lateral |
 | `Ctrl+S` | Guardar nota | Guarda manualmente la nota actual (útil si el guardado automático está desactivado) |
-| `Alt+M` | Menú de la aplicación | Abre el menú de la barra de título (flechas para navegar, `Intro` para confirmar, `Esc` para cerrar) |
+| `Alt+M` | Menú de la aplicación | Abre el menú de la barra de título (flechas para navegar, `Intro` para confirmar, `Esc` para cerrar). Con el editor enfocado, `Alt+M` abre el mapa de caracteres |
 | `F3` | Buscar en la nota | Abre la barra de búsqueda interna; `Intro` va a la coincidencia siguiente, `Shift+Intro` a la anterior y `Esc` la cierra |
+| `Alt+V` | Alternar vista de notas | Recorre las vistas de la lista. Con el editor enfocado, `Alt+V` abre el diálogo de vídeo |
+| `Alt+E` | Selector de emoji | Abre el selector de emoji |
+| `Alt+P` / `Alt+K` / `Alt+X` / `Alt+W` | Exportar | Exporta la nota actual como PDF / Markdown / texto plano / HTML |
+| `Alt+F4` | Cerrar la app | Cierra CyberNotes, incluso si la X de la ventana minimiza a la bandeja |
 
 ---
 
@@ -104,8 +108,8 @@ Aplica formato al texto y gestiona el historial de edición dentro del editor:
 | `Ctrl+K` | Insertar / editar enlace | Abre el diálogo de enlace para el texto seleccionado |
 | `Ctrl+G` | Insertar imagen | Abre el selector de imágenes |
 | `Ctrl+T` | Insertar tabla | Abre la configuración de inserción de tablas |
-| `Alt+V` | Insertar vídeo | Abre el diálogo de inserción de vídeo |
-| `Alt+M` | Mapa de caracteres | Abre el mapa de caracteres especiales |
+| `Alt+V` | Insertar vídeo | Abre el diálogo de inserción de vídeo con el editor enfocado |
+| `Alt+M` | Mapa de caracteres | Abre el mapa de caracteres especiales con el editor enfocado |
 | `Alt+E` | Selector de emoji | Abre el selector de emoji |
 | `Ctrl+Espacio` | Quitar formato | Elimina las marcas y estilos de bloque de la selección |
 | `Shift+F3` | Cambiar mayúsculas | Alterna entre oración → minúsculas → MAYÚSCULAS → Cada Palabra Con Mayúscula → mAYÚSCULAS iNVERTIDAS |

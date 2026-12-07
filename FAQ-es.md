@@ -93,8 +93,8 @@ Sí. Establece un fondo propio en Configuración → Apariencia.
 ### ¿Puedo ajustar los efectos de cristal?
 Sí. Configura la intensidad del desenfoque (0–40 px) y la opacidad de la superposición (0–95 %).
 
-### ¿CyberNotes es bilingüe?
-Sí. Interfaz completa en inglés y español con cambio instantáneo.
+### ¿CyberNotes es multilingüe?
+Sí. Interfaz completa en inglés, español, alemán, francés, italiano y portugués (Brasil), con cambio instantáneo.
 
 ---
 

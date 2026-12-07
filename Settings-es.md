@@ -10,7 +10,7 @@ CyberNotes agrupa sus opciones en seis pestañas de la ventana de Configuración
 
 | Opción | Descripción |
 |---|---|
-| **Idioma de la interfaz** | Español / English, se aplica al instante |
+| **Idioma de la interfaz** | English, Español, Deutsch, Français, Italiano o Português (Brasil); se aplica al instante |
 | **Nombre para saludos** | Nombre usado en los saludos de CyberNotes (`Tu nombre`) |
 | **Cerrar a la bandeja de sistema** | Al pulsar X la app sigue activa en la bandeja |
 | **Minimizar a la bandeja de sistema** | Al minimizar, oculta la ventana de la barra de tareas |
