@@ -114,16 +114,13 @@ Establece una imagen de fondo propia:
 
 ## Idioma
 
-### Compatibilidad bilingüe
-| Idioma | Estado |
-|---|---|
-| **Inglés** | Compatibilidad completa |
-| **Español** | Compatibilidad completa |
+### Compatibilidad de idiomas
+CyberNotes incluye seis idiomas de interfaz: inglés, español, alemán, francés, italiano y portugués (Brasil). El inglés es la referencia y la reserva.
 
 ### Cambiar de idioma
 1. Ve a Configuración → General
 2. Selecciona **Idioma**
-3. Elige inglés o español
+3. Elige uno de los seis idiomas
 4. El cambio se aplica al instante
 
 ### Cobertura de la traducción

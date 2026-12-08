@@ -114,16 +114,13 @@ Set a custom background image:
 
 ## Language
 
-### Bilingual Support
-| Language | Status |
-|---|---|
-| **English** | Full support |
-| **Spanish** | Full support |
+### Language Support
+CyberNotes ships six interface languages: English, Spanish, German, French, Italian and Portuguese (Brazil). English is the reference locale and the fallback.
 
 ### Switching Language
 1. Go to Settings → General
 2. Select **Language**
-3. Choose English or Spanish
+3. Choose one of the six languages
 4. Changes apply instantly
 
 ### Translation Coverage
