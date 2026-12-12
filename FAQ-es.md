@@ -12,7 +12,7 @@ Preguntas generales sobre las funciones, la configuración y la resolución de p
 CyberNotes es una aplicación de escritorio para tomar notas centrada en la privacidad, con texto enriquecido, carpetas, pestañas y notas flotantes. Guarda todos los datos 100 % en local, en una base de datos SQLite (better-sqlite3 con WAL), sin nube, sin cuentas y sin seguimiento.
 
 ### ¿CyberNotes es gratuito?
-Sí. CyberNotes es gratuito y de código abierto bajo la licencia GPLv3. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberNotes#%EF%B8%8F-donate).
+Sí. CyberNotes es gratuito y de código abierto bajo la licencia GPL-3.0-only. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberNotes#%EF%B8%8F-donate).
 
 ### ¿Dónde se guardan mis datos?
 Todos los datos se guardan en local, en `%APPDATA%\CyberNotes\`. No se envía nada a servidores externos.
