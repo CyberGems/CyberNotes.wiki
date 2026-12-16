@@ -2,7 +2,7 @@
 
 # Customization
 
-CyberNotes offers extensive customization: 3 visual themes, 10 accent colors, glass effects, backgrounds, and UI scaling.
+CyberNotes offers extensive customization: 3 visual themes, 11 accent colors, glass effects, backgrounds, and UI scaling.
 
 ---
 

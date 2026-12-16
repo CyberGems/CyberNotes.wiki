@@ -23,7 +23,7 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 | **Adaptive Workspace** | Collapse the sidebar or line-number gutter; menus adapt to the screen |
 | **Organization** | Folders, tabs, floating notes, favorites, drag & drop |
 | **Security** | Master password, auto-lock, privacy shield |
-| **Customization** | 3 themes, 10 accent colors, glass effects, UI scaling |
+| **Customization** | 3 themes, 11 accent colors, glass effects, UI scaling |
 | **Desktop Integration** | System tray, global hotkey, auto-start, suite recommendations |
 | **Data** | Export/import for Markdown, HTML and JSON; automatic backups; local usage statistics |
 | **Save Feedback** | Timestamped save status in the editor and floating notes |

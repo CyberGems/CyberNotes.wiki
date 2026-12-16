@@ -2,7 +2,7 @@
 
 # Personalización
 
-CyberNotes ofrece una personalización amplia: 3 temas visuales, 10 colores de acento, efectos de cristal, fondos y escala de la interfaz.
+CyberNotes ofrece una personalización amplia: 3 temas visuales, 11 colores de acento, efectos de cristal, fondos y escala de la interfaz.
 
 ---
 
