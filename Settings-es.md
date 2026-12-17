@@ -2,7 +2,7 @@
 
 # Configuración
 
-CyberNotes agrupa sus opciones en seis pestañas de la ventana de Configuración: `GENERAL`, `APARIENCIA`, `NOTAS FLOTANTES`, `SEGURIDAD`, `RESPALDO Y DATOS` y `ESTADÍSTICAS`.
+CyberNotes agrupa sus opciones en siete pestañas de la ventana de Configuración: `GENERAL`, `APARIENCIA`, `NOTAS FLOTANTES`, `TECLAS DE BLOQUEO`, `SEGURIDAD`, `RESPALDO Y DATOS` y `ESTADÍSTICAS`. Cada pestaña muestra un título y una descripción breve sobre sus ajustes.
 
 ---
 
@@ -20,8 +20,8 @@ CyberNotes agrupa sus opciones en seis pestañas de la ventana de Configuración
 | **Atajo global de ventana** | Atajo para mostrar/ocultar (por defecto `Alt+Shift+N`), con restaurar y limpiar |
 | **Restaurar sesión de pestañas** | Reabre todas las pestañas y la nota activa de la sesión anterior |
 | **Autoguardado** | Guarda mientras escribes; si se desactiva, usa el botón Guardar |
-| **Desactivar Bloq Mayús por inactividad** | Desactiva Bloq Mayús tras un periodo ajustable de inactividad del teclado, con **Tiempo de inactividad**, **Sonido de Bloq Mayús** (Silenciar, Click Mecánico, Chirp Cyber-Beep, Chime Digital, Blip de Glitch), **Escuchar** y **Ámbito del sonido** (solo dentro de la app o global) |
 | **Avisos omitidos** | Recuento de avisos descartados con **Restaurar avisos** |
+| **Atajos de teclado** | Tarjeta que abre la hoja de atajos de teclado desde la pestaña actual |
 | **Diccionario personal** | Palabras añadidas al corrector ortográfico |
 
 ## APARIENCIA
@@ -29,12 +29,13 @@ CyberNotes agrupa sus opciones en seis pestañas de la ventana de Configuración
 | Opción | Descripción |
 |---|---|
 | **Tema** | CyberNotes, Gris, Claro |
-| **Color de acento** | Original (cian), Índigo, Rosa, Verde, Naranja, Violeta, Azul, Rojo, Menta y Ámbar. Se aplica a CyberNotes y Claro; Gris permanece neutro. Se guarda al reiniciar. |
+| **Color de acento** | Original (cian), Índigo, Rosa, Verde, Naranja, Violeta, Azul, Rojo, Menta, Ámbar y Plata. Se aplica a CyberNotes y Claro; Gris permanece neutro. Se guarda al reiniciar. |
 | **Intensidad de color** | 0–100 % para los temas con color (no aplica a Gris ni Claro) |
 | **Fondo personalizado** | Imagen de fondo con **Cambiar imagen** |
 | **Efecto Glass (Desenfoque)** | 0–40 px |
 | **Opacidad del Overlay** | 0–95 % |
 | **Ancho de pestañas** | Normal o Ancho (+30 %) |
+| **Desplazamiento del título de pestañas** | Desplaza los títulos largos al pasar el ratón (activado por defecto) |
 | **Mostrar contador de líneas** | Línea y columna actuales |
 | **Líneas numeradas (gutter)** | Numeración a la izquierda |
 | **Guías de continuación de línea** | Marca los renglones de continuación en el gutter |
@@ -65,6 +66,17 @@ Abre **Más → Configuración rápida** en la barra de título para los control
 | **Anclar por defecto** | Las notas nuevas quedan siempre encima |
 | **Zoom predeterminado** | Nivel de zoom inicial |
 | **Tamaño predeterminado** | Compacto (280 × 300), Estándar (320 × 360) o Amplio (400 × 450) |
+
+---
+
+## TECLAS DE BLOQUEO
+
+| Opción | Descripción |
+|---|---|
+| **Auto-desbloqueo de Bloq Mayús** | Desactiva Bloq Mayús tras un periodo ajustable de inactividad del teclado, con **Tiempo de inactividad** |
+| **Teclas notificadas** | Bloq Mayús, Bloq Num, Bloq Despl e Insert: teclas que muestran el aviso y suenan al activarse o desactivarse |
+| **Aviso de teclas Lock** | **Mostrar aviso de teclas Lock**, **Posición en pantalla** (cuadrícula de anclaje 3×3, recordada por monitor), **Monitor** (cursor o principal), **Duración** (temporal o persistente hasta cerrarlo), **Opacidad**, **Botón de ajustes en el aviso**, **Animaciones del aviso**, **Ocultar aviso en pantalla completa** y **Probar aviso** |
+| **Sonido de teclas Lock** | Interruptor maestro **Reproducir sonido de teclas Lock**, preset (Click Mecánico, Chirp Cyber-Beep, Chime Digital, Blip de Glitch), **Escuchar** y **Ámbito del sonido** (solo dentro de la app o global) |
 
 ---
 

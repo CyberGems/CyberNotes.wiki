@@ -164,7 +164,7 @@ El indicador aparece en el pie del editor y en la barra de las notas flotantes. 
 | **Error** | El último guardado ha fallado |
 
 ### Barra de la nota flotante
-Cuando una nota flotante es demasiado estrecha para mostrar todas las acciones, sitúa el puntero sobre la barra y usa la rueda del ratón para desplazarte horizontalmente hasta los botones ocultos.
+Cuando una nota flotante es demasiado estrecha para mostrar todas las acciones, las acciones extra pasan a un menú Más al final de la barra.
 
 ---
 

@@ -17,7 +17,7 @@ CyberNotes ofrece una personalización amplia: 3 temas visuales, 11 colores de a
 
 ### Color de acento
 
-Abre **Configuración → Apariencia → Color de acento** para elegir una de estas diez opciones:
+Abre **Configuración → Apariencia → Color de acento** para elegir una de estas once opciones:
 
 - **Original (cian)**: el acento predeterminado, alineado con la suite y el icono de la app.
 - **Índigo**: el antiguo violeta original de CyberNotes.
@@ -29,6 +29,7 @@ Abre **Configuración → Apariencia → Color de acento** para elegir una de es
 - **Rojo**
 - **Menta**
 - **Ámbar**
+- **Plata**
 
 El acento se aplica al instante a los temas **CyberNotes** y **Claro**, con tonos adaptados a cada tema. El tema **Gris** conserva su paleta neutra y desactiva el selector; tu elección se mantiene al volver a otro tema. La selección se guarda al reiniciar y se utiliza en la pantalla de inicio y el menú de la bandeja.
 

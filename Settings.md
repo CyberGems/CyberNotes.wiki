@@ -2,7 +2,7 @@
 
 # Settings
 
-CyberNotes groups its options in six tabs of the Settings modal: `GENERAL`, `APPEARANCE`, `FLOATING NOTES`, `SECURITY`, `BACKUP & DATA` and `STATISTICS`.
+CyberNotes groups its options in seven tabs of the Settings modal: `GENERAL`, `APPEARANCE`, `FLOATING NOTES`, `LOCK KEYS`, `SECURITY`, `BACKUP & DATA` and `STATISTICS`. Each tab shows a title and a short description above its settings.
 
 ---
 
@@ -20,8 +20,8 @@ CyberNotes groups its options in six tabs of the Settings modal: `GENERAL`, `APP
 | **Global window shortcut** | Show/hide hotkey (default `Alt+Shift+N`), with restore and clear |
 | **Restore latest tabs session** | Reopens all tabs and the active note from the last session |
 | **Autosave** | Saves while you type; when off, use the Save button |
-| **Auto-unlock Caps Lock on inactivity** | Turns Caps Lock off after a configurable keyboard inactivity period, with **Inactivity timeout**, **Caps Lock Sound** (Muted, Mechanical Click, Cyber-Beep Chirp, Digital Chime, Glitch Blip), **Preview** and **Sound Scope** (only inside the app or global) |
 | **Dismissed warnings** | Count of dismissed notices with **Restore warnings** |
+| **Keyboard shortcuts** | Card that opens the keyboard shortcuts sheet from the current tab |
 | **Personal dictionary** | Words added to the spell checker |
 
 ## APPEARANCE
@@ -29,12 +29,13 @@ CyberNotes groups its options in six tabs of the Settings modal: `GENERAL`, `APP
 | Setting | Description |
 |---|---|
 | **Theme** | CyberNotes, Gray, Light |
-| **Accent color** | Original (cyan), Indigo, Pink, Green, Orange, Violet, Blue, Red, Mint, Amber. Applies to CyberNotes and Light; Gray stays neutral. Saved across restarts. |
+| **Accent color** | Original (cyan), Indigo, Pink, Green, Orange, Violet, Blue, Red, Mint, Amber, Silver. Applies to CyberNotes and Light; Gray stays neutral. Saved across restarts. |
 | **Color Intensity** | 0–100 % for themes with colour (not applicable to Gray or Light) |
 | **Custom Background** | Background image with **Change image** |
 | **Glass Blur Effect** | 0–40 px |
 | **Overlay Opacity** | 0–95 % |
 | **Tab Width** | Normal or Wide (+30 %) |
+| **Tab title scroll** | Scrolls long tab titles on hover (on by default) |
 | **Show line counter** | Current line and column |
 | **Line numbers (gutter)** | Numbering on the left |
 | **Wrapped line guides** | Marks wrapped continuation rows in the gutter |
@@ -65,6 +66,17 @@ Open **More → Quick Settings** in the title bar for the common editor toggles 
 | **Pin by default** | New notes stay always on top |
 | **Default zoom** | Initial zoom level |
 | **Default window size** | Compact (280 × 300), Standard (320 × 360) or Large (400 × 450) |
+
+---
+
+## LOCK KEYS
+
+| Setting | Description |
+|---|---|
+| **Caps Lock auto-unlock** | Turns Caps Lock off after a configurable keyboard inactivity period, with **Inactivity timeout** |
+| **Notified keys** | Caps Lock, Num Lock, Scroll Lock and Insert: keys that show the toast and play the sound when turned on or off |
+| **Lock keys toast** | **Show lock keys toast**, **Screen position** (3×3 anchor grid, remembered per monitor), **Monitor** (cursor or primary), **Duration** (timed or persistent until closed), **Opacity**, **Settings button on the toast**, **Toast animations**, **Hide toast in fullscreen** and **Preview toast** |
+| **Lock keys sound** | **Play lock key sound** master switch, preset (Mechanical Click, Cyber-Beep Chirp, Digital Chime, Glitch Blip), **Preview** and **Sound scope** (only inside the app or global) |
 
 ---
 

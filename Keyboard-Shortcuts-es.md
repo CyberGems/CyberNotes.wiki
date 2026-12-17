@@ -36,13 +36,23 @@ Gestiona notas, carpetas y búsquedas desde cualquier punto de CyberNotes:
 | `Ctrl+Shift+N` | Nueva carpeta | Abre el diálogo de creación y enfoca el campo del nombre |
 | `Ctrl+D` | Duplicar nota | Duplica la nota seleccionada en la lista (dentro del editor, aplica tachado) |
 | `Ctrl+F` | Buscar notas | Resalta y enfoca el campo de búsqueda de la barra lateral |
+| `Alt+N` | Notas recientes | Abre o alterna el panel de notas recientes; flechas, `Inicio`/`Fin`, `Intro` y `Esc` funcionan dentro |
+| `Alt+B` | Bloquear app | Bloquea la aplicación |
 | `Ctrl+S` | Guardar nota | Guarda manualmente la nota actual (útil si el guardado automático está desactivado) |
-| `Alt+M` | Menú de la aplicación | Abre el menú de la barra de título (flechas para navegar, `Intro` para confirmar, `Esc` para cerrar). Con el editor enfocado, `Alt+M` abre el mapa de caracteres |
+| `Alt+L` | Cambiar diseño | Recorre los diseños de la lista de notas; funciona con el editor enfocado |
+| `Alt+I` | Alternar barra lateral | Colapsa o expande la barra lateral; funciona con el editor enfocado |
+| `Alt+O` | Menú Más opciones | Abre el menú Más opciones de la barra de título (flechas para navegar, `Intro` para confirmar, `Esc` para cerrar); funciona con el editor enfocado |
+| `F1` | Acerca de | Abre Acerca de |
+| `Ctrl+/` | Hoja de atajos | Abre o cierra la hoja de atajos de teclado con búsqueda |
+| `Ctrl+,` | Configuración | Abre Configuración |
 | `F3` | Buscar en la nota | Abre la barra de búsqueda interna; `Intro` va a la coincidencia siguiente, `Shift+Intro` a la anterior y `Esc` la cierra |
 | `Alt+V` | Alternar vista de notas | Recorre las vistas de la lista. Con el editor enfocado, `Alt+V` abre el diálogo de vídeo |
 | `Alt+E` | Selector de emoji | Abre el selector de emoji |
 | `Alt+P` / `Alt+K` / `Alt+X` / `Alt+W` | Exportar | Exporta la nota actual como PDF / Markdown / texto plano / HTML |
 | `Alt+F4` | Cerrar la app | Cierra CyberNotes, incluso si la X de la ventana minimiza a la bandeja |
+
+### Hoja de atajos
+La hoja agrupa todos los atajos, filtra por grupo, resalta coincidencias, se mueve con las flechas, copia el atajo resaltado con `Intro` o un clic y copia la lista filtrada con **Copiar todo**. Los atajos globales de ventana muestran un distintivo **Personalizado**, su atajo predeterminado y la acción **Restablecer atajo**; los atajos en conflicto muestran un aviso y Configuración rechaza un atajo global que choque con otra acción.
 
 ---
 

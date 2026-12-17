@@ -71,8 +71,8 @@ Auto-lock secures your notes after a period of inactivity. Set the timeout in Se
 ### What is the privacy shield?
 The privacy shield hides note content when the app is minimized or hidden, preventing shoulder surfing.
 
-### What is the Caps Lock Manager?
-It can turn Caps Lock off after an adjustable period of keyboard inactivity in the editor. The title bar shows its state and countdown, and a dismissible notice confirms automatic shutoff. Sound notifications are optional.
+### What are the lock key settings?
+Settings → Lock keys can turn Caps Lock off after an adjustable period of keyboard inactivity in the editor. The title bar shows its state and countdown, and a dismissible notice confirms automatic shutoff. The same tab configures an on-screen toast for Caps Lock, Num Lock, Scroll Lock and Insert, the shared sound with its master switch, and a preview of every notified key. The toast pauses on hover, dismisses on click and can stay until closed.
 
 ---
 
@@ -85,7 +85,7 @@ It can turn Caps Lock off after an adjustable period of keyboard inactivity in t
 
 ### Can I change the accent color?
 
-Yes. **Settings → Appearance → Accent color** offers ten colors, including the default **Original (cyan)** and the former original **Indigo**. The selection applies to CyberNotes and Light and is saved across restarts. Gray stays neutral and preserves your selection for the other themes. See [Accent Color](Customization#accent-color) for the full list.
+Yes. **Settings → Appearance → Accent color** offers eleven colors, including the default **Original (cyan)**, the former original **Indigo** and **Silver**. The selection applies to CyberNotes and Light and is saved across restarts. Gray stays neutral and preserves your selection for the other themes. See [Accent Color](Customization#accent-color) for the full list.
 
 ### Can I use a custom background?
 Yes. Set a custom wallpaper in Settings → Appearance.

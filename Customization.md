@@ -17,7 +17,7 @@ CyberNotes offers extensive customization: 3 visual themes, 11 accent colors, gl
 
 ### Accent Color
 
-Open **Settings → Appearance → Accent color** to choose one of these ten options:
+Open **Settings → Appearance → Accent color** to choose one of these eleven options:
 
 - **Original (cyan)**: the default accent, aligned with the suite and app icon.
 - **Indigo**: the former original CyberNotes violet.
@@ -29,6 +29,7 @@ Open **Settings → Appearance → Accent color** to choose one of these ten opt
 - **Red**
 - **Mint**
 - **Amber**
+- **Silver**
 
 The accent applies instantly to the **CyberNotes** and **Light** themes, with tones adapted to each theme. The **Gray** theme keeps its neutral palette and disables the selector; your choice is preserved when you return to another theme. The selection is saved across restarts and used by the startup screen and tray menu.
 

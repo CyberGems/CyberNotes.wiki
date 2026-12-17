@@ -164,7 +164,7 @@ The save indicator appears in the editor footer and floating-note toolbar. It sh
 | **Error** | The latest save failed |
 
 ### Floating Note Toolbar
-When a floating note is too narrow to show every toolbar action, place the pointer over the toolbar and use the mouse wheel to scroll horizontally to the hidden buttons.
+When a floating note is too narrow to show every toolbar action, the extra actions move into a More menu at the end of the toolbar.
 
 ---
 

@@ -71,8 +71,8 @@ El bloqueo automático protege tus notas tras un período de inactividad. Ajusta
 ### ¿Qué es el escudo de privacidad?
 El escudo de privacidad oculta el contenido de las notas cuando la aplicación se minimiza o se oculta, para evitar miradas indiscretas.
 
-### ¿Qué es el gestor de Bloq Mayús?
-Puede desactivar Bloq Mayús tras un período ajustable de inactividad del teclado en el editor. La barra de título muestra su estado y la cuenta atrás, y un aviso que se puede cerrar confirma la desactivación automática. Los avisos sonoros son opcionales.
+### ¿Qué son los ajustes de teclas de bloqueo?
+Configuración → Teclas de bloqueo puede desactivar Bloq Mayús tras un período ajustable de inactividad del teclado en el editor. La barra de título muestra su estado y la cuenta atrás, y un aviso que se puede cerrar confirma la desactivación automática. La misma pestaña configura un aviso en pantalla para Bloq Mayús, Bloq Num, Bloq Despl e Insert, el sonido compartido con su interruptor maestro y una vista previa de cada tecla notificada. El aviso se pausa al pasar el ratón, se cierra con un clic y puede quedarse hasta que se cierre.
 
 ---
 
@@ -85,7 +85,7 @@ Puede desactivar Bloq Mayús tras un período ajustable de inactividad del tecla
 
 ### ¿Puedo cambiar el color de acento?
 
-Sí. **Configuración → Apariencia → Color de acento** ofrece diez colores, incluidos **Original (cian)**, el predeterminado, e **Índigo**, el antiguo original. La selección se aplica a CyberNotes y Claro y se guarda al reiniciar. Gris permanece neutro y conserva tu selección para los otros temas. Consulta [Color de acento](Customization-es#color-de-acento) para ver la lista completa.
+Sí. **Configuración → Apariencia → Color de acento** ofrece once colores, incluidos **Original (cian)**, el predeterminado, **Índigo**, el antiguo original, y **Plata**. La selección se aplica a CyberNotes y Claro y se guarda al reiniciar. Gris permanece neutro y conserva tu selección para los otros temas. Consulta [Color de acento](Customization-es#color-de-acento) para ver la lista completa.
 
 ### ¿Puedo usar un fondo personalizado?
 Sí. Establece un fondo propio en Configuración → Apariencia.

@@ -2,7 +2,7 @@
 
 # Seguridad
 
-CyberNotes incluye funciones de seguridad sólidas: desbloqueo con contraseña o PIN, códigos de recuperación sin conexión, bloqueo automático, escudo de privacidad y gestor de Bloq Mayús.
+CyberNotes incluye funciones de seguridad sólidas: desbloqueo con contraseña o PIN, códigos de recuperación sin conexión, bloqueo automático, escudo de privacidad y el gestor de teclas de bloqueo.
 
 ---
 
@@ -20,7 +20,9 @@ Cada secreto de bloqueo debería tener un código de recuperación de un solo us
 2. Cópialo en un lugar seguro **fuera de este ordenador** y confirma para continuar
 3. Regenera el código cuando quieras desde Configuración → Seguridad (el anterior deja de funcionar)
 4. Campo de pista opcional, visible en la pantalla de bloqueo
-5. Flujo de olvido en la pantalla de bloqueo: introduce el código y crea un secreto nuevo; 5 intentos fallidos activan una espera de 30 segundos
+5. Flujo de olvido en la pantalla de bloqueo: introduce el código y crea un secreto nuevo; el código es de un solo uso y se sustituye en el mismo paso, y el código nuevo se muestra antes de desbloquear
+6. Tras cinco intentos fallidos en diez minutos, cada fallo adicional espera 30 segundos, duplicándose con bloqueos repetidos hasta 30 minutos; el mismo límite se aplica a contraseña y recuperación
+7. Cambiar o quitar la contraseña revalida el secreto actual en el proceso principal
 
 ### Hash de la contraseña
 - bcryptjs (JavaScript puro)
@@ -74,29 +76,31 @@ Cuando la aplicación se oculta o se minimiza:
 
 ---
 
-## Gestor de Bloq Mayús
+## Gestor de teclas de bloqueo
 
 ### Qué hace
-Vigila el estado de Bloq Mayús en el editor y puede:
+Vigila Bloq Mayús, Bloq Num, Bloq Despl e Insert, y puede:
 - Desactivar Bloq Mayús tras un período configurable de inactividad del teclado (de 5 segundos a 24 horas)
 - Mostrar el estado activo y la cuenta atrás o el progreso en la barra de título
 - Mostrar un aviso que se puede cerrar tras la desactivación automática
-- Reproducir avisos sonoros opcionales
+- Mostrar un aviso en pantalla cuando cambia una tecla notificada, con ancla por monitor, opacidad, duración temporal o persistente, pausa al pasar el ratón, cierre con clic, botón de cerrar al pasar el ratón y ocultación automática con una ventana en pantalla completa
+- Reproducir un sonido compartido para cada tecla notificada
 
 ### Presets de sonido
 | Preset | Descripción |
 |---|---|
-| **Off** | Sin sonido |
 | **Click** | Clic mecánico |
 | **Beep** | Pitido cibernético |
 | **Chime** | Campanilla digital |
 | **Glitch** | Destello glitch |
 
+El interruptor maestro **Reproducir sonido de teclas Lock** silencia todo sonido de teclas de bloqueo sin perder el preset elegido. El preset y el alcance siguen las teclas notificadas elegidas en Configuración → Teclas de bloqueo.
+
 ### Alcance del sonido
 | Alcance | Descripción |
 |---|---|
 | **Aplicación** | Sonido solo cuando CyberNotes tiene el foco |
-| **Global** | Sonido cada vez que cambia Bloq Mayús |
+| **Global** | Sonido cada vez que cambia una tecla notificada |
 
 ### Tecnología de audio
 - Sintetizador de Web Audio API

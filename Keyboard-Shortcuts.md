@@ -36,13 +36,23 @@ Quickly manage notes, folders, and searches from anywhere within CyberNotes:
 | `Ctrl+Shift+N` | New Folder | Opens the folder creation modal and focuses the folder name input |
 | `Ctrl+D` | Duplicate Note | Duplicates the selected note in the note list (inside the editor, applies strikethrough) |
 | `Ctrl+F` | Search Notes | Highlights and focuses the search input in the sidebar |
+| `Alt+N` | Recent Notes | Opens or toggles the recent notes popover; arrows, `Home`/`End`, `Enter` and `Esc` work inside it |
+| `Alt+B` | Lock App | Locks the application |
 | `Ctrl+S` | Save Note | Manually saves the current note (useful when autosave is disabled) |
-| `Alt+M` | App Menu | Opens the title bar menu (arrows navigate, `Enter` confirms, `Esc` closes). With the editor focused, `Alt+M` opens the character map instead |
+| `Alt+L` | Switch Layout | Cycles the note list view layout; works while the editor has focus |
+| `Alt+I` | Toggle Sidebar | Collapses or expands the sidebar; works while the editor has focus |
+| `Alt+O` | More Options Menu | Opens the title bar More options menu (arrows navigate, `Enter` confirms, `Esc` closes); works while the editor has focus |
+| `F1` | About | Opens About |
+| `Ctrl+/` | Shortcuts Sheet | Opens or closes the searchable keyboard shortcuts sheet |
+| `Ctrl+,` | Settings | Opens Settings |
 | `F3` | Find in Note | Opens the in-note search bar; `Enter` next match, `Shift+Enter` previous, `Esc` closes |
 | `Alt+V` | Cycle Note Views | Cycles the note-list view. With the editor focused, `Alt+V` opens the video dialog instead |
 | `Alt+E` | Emoji Picker | Opens the emoji selector |
 | `Alt+P` / `Alt+K` / `Alt+X` / `Alt+W` | Export | Exports the current note as PDF / Markdown / plain text / HTML |
 | `Alt+F4` | Close App | Closes CyberNotes, even when the window X is set to minimize to the tray |
+
+### Shortcuts Sheet
+The sheet groups every shortcut, filters by group, highlights matches, moves with the arrow keys, copies the highlighted shortcut with `Enter` or a click, and copies the filtered list with **Copy all**. Global window shortcuts show a **Customized** badge, their default chord and a **Reset shortcut** action; conflicting chords show a warning, and Settings rejects a global hotkey that collides with another action.
 
 ---
 
