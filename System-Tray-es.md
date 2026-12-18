@@ -27,6 +27,7 @@ CyberNotes permanece en el área de notificación. El icono de la bandeja abre u
 | Elemento | Acción |
 |---|---|
 | **Mantener visible en la bandeja del sistema** | Abre la guía de anclaje con un acceso directo a la configuración de iconos de la barra de tareas de Windows. |
+| **Atajos de teclado** | Restaura CyberNotes y abre la hoja de atajos de teclado con búsqueda. |
 | **Establecer contraseña...** | Abre la configuración de la contraseña de la app. |
 | **Documentación en línea** | Abre el wiki de CyberNotes. |
 | **Preguntas frecuentes** | Abre las FAQ del wiki. |

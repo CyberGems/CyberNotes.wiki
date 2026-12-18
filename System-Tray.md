@@ -27,6 +27,7 @@ CyberNotes stays in the notification area. The tray icon opens a custom HTML pop
 | Item | Action |
 |---|---|
 | **Keep visible in the system tray** | Opens the tray pin guidance with a shortcut to the Windows taskbar-icon settings. |
+| **Keyboard shortcuts** | Restores CyberNotes and opens the searchable keyboard shortcuts sheet. |
 | **Set password...** | Opens the app password setup. |
 | **Online documentation** | Opens the CyberNotes wiki. |
 | **FAQ** | Opens the wiki FAQ. |
