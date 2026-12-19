@@ -54,6 +54,8 @@ Quickly manage notes, folders, and searches from anywhere within CyberNotes:
 ### Shortcuts Sheet
 The sheet groups every shortcut, filters by group, highlights matches, moves with the arrow keys, copies the highlighted shortcut with `Enter` or a click, and copies the filtered list with **Copy all**. Global window shortcuts show a **Customized** badge, their default chord and a **Reset shortcut** action; conflicting chords show a warning, and Settings rejects a global hotkey that collides with another action.
 
+![Keyboard shortcuts sheet showing groups, filters and copy controls](images/wiki-shortcuts-modal-en.png)
+
 ---
 
 ## Note List Navigation

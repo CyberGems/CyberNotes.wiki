@@ -54,6 +54,8 @@ Gestiona notas, carpetas y búsquedas desde cualquier punto de CyberNotes:
 ### Hoja de atajos
 La hoja agrupa todos los atajos, filtra por grupo, resalta coincidencias, se mueve con las flechas, copia el atajo resaltado con `Intro` o un clic y copia la lista filtrada con **Copiar todo**. Los atajos globales de ventana muestran un distintivo **Personalizado**, su atajo predeterminado y la acción **Restablecer atajo**; los atajos en conflicto muestran un aviso y Configuración rechaza un atajo global que choque con otra acción.
 
+![Hoja de atajos de teclado con grupos, filtros y controles de copia](images/wiki-shortcuts-modal-es.png)
+
 ---
 
 ## Navegación por la lista de notas
