@@ -38,15 +38,6 @@ Esta guía explica cómo instalar CyberNotes, compilarlo desde el código fuente
 2. Ejecútala directamente, sin instalación
 3. La configuración se guarda en la carpeta de la aplicación
 
-### Configuración inicial
-
-La primera vez que se abre CyberNotes aparece una pantalla de bienvenida antes de crear cualquier nota:
-
-1. Elige el idioma de la interfaz; las notas de bienvenida se crean en ese idioma
-2. Elige un tema, con vista previa en vivo mientras decides
-3. Opcionalmente, escribe el nombre que se usará en los saludos según la hora (puedes omitirlo)
-4. Termina para crear las notas de bienvenida, o cierra la aplicación desde la propia pantalla de bienvenida
-
 ### Windows SmartScreen
 
 Windows puede mostrar un aviso de SmartScreen la primera vez que ejecutes el instalador de CyberNotes; es normal hasta que Windows le dé reputación suficiente al archivo. Lo mismo puede ocurrir al abrir la versión portable.
@@ -55,6 +46,19 @@ Para continuar:
 
 1. Haz clic en **Más información**.
 2. Haz clic en **Ejecutar de todos modos**.
+
+---
+
+## Primer arranque
+
+En el primer inicio con un perfil nuevo, CyberNotes muestra una pantalla de bienvenida antes de crear cualquier nota:
+
+1. Elige el idioma de la interfaz; las notas de bienvenida se crean en ese idioma
+2. Elige un tema, con vista previa en vivo mientras decides
+3. Opcionalmente, escribe el nombre que se usará en los saludos según la hora (puedes omitirlo)
+4. Elige **Comenzar** u **Omitir** para completar la configuración y crear las notas de bienvenida, o cierra la aplicación desde la pantalla de bienvenida para dejar la configuración inicial pendiente hasta el próximo inicio
+
+Las bibliotecas existentes omiten esta pantalla. No hay ninguna entrada de menú para volver a abrirla después de la configuración.
 
 ---
 
