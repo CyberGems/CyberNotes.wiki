@@ -23,7 +23,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberNotes.
 | **Espacio de trabajo adaptable** | Oculta la barra lateral o la numeración de líneas; los menús se adaptan a la pantalla |
 | **Organización** | Carpetas, pestañas, notas flotantes, favoritos y arrastrar y soltar |
 | **Seguridad** | Contraseña maestra, bloqueo automático y escudo de privacidad |
-| **Personalización** | 3 temas, 11 colores de acento, efectos de cristal y escala de la interfaz |
+| **Personalización** | 3 temas, 10 colores de acento, efectos de cristal y escala de la interfaz |
 | **Integración con Windows** | Bandeja del sistema, atajo global, inicio automático y recomendaciones de la suite |
 | **Datos** | Exportación e importación en Markdown, HTML y JSON; copias automáticas; estadísticas de uso locales |
 | **Estado de guardado** | Hora del último guardado en el editor y en las notas flotantes |

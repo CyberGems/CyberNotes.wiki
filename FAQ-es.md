@@ -85,7 +85,7 @@ Configuración → Teclas de bloqueo puede desactivar Bloq Mayús tras un perío
 
 ### ¿Puedo cambiar el color de acento?
 
-Sí. **Configuración → Apariencia → Color de acento** ofrece once colores, incluidos **Original (cian)**, el predeterminado, **Índigo**, el antiguo original, y **Plata**. La selección se aplica a CyberNotes y Claro y se guarda al reiniciar. Gris permanece neutro y conserva tu selección para los otros temas. Consulta [Color de acento](Customization-es#color-de-acento) para ver la lista completa.
+Sí. **Configuración → Apariencia → Color de acento del tema** ofrece diez círculos: Cian (predeterminado), Azul, Violeta, Fucsia, Rosa, Rojo, Coral, Ámbar, Verde y Plata. La selección se aplica a CyberNotes, Gris y Claro y se guarda al reiniciar. Plata mantiene Gris en monocromo. Consulta [Color de acento](Customization-es#color-de-acento) para ver la lista completa.
 
 ### ¿Puedo usar un fondo personalizado?
 Sí. Establece un fondo propio en Configuración → Apariencia.

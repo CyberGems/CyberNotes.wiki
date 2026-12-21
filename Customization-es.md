@@ -2,7 +2,7 @@
 
 # Personalización
 
-CyberNotes ofrece una personalización amplia: 3 temas visuales, 11 colores de acento, efectos de cristal, fondos y escala de la interfaz.
+CyberNotes ofrece una personalización amplia: 3 temas visuales, 10 colores de acento, efectos de cristal, fondos y escala de la interfaz.
 
 ---
 
@@ -12,26 +12,25 @@ CyberNotes ofrece una personalización amplia: 3 temas visuales, 11 colores de a
 | Tema | Descripción |
 |---|---|
 | **CyberNotes** | Tema oscuro predeterminado con un color de acento |
-| **Gray** | Tema en escala de grises refinada, sin color |
+| **Gray** | Escala de grises sobria con tu color de acento |
 | **Light** | Tema claro con un color de acento |
 
 ### Color de acento
 
-Abre **Configuración → Apariencia → Color de acento** para elegir una de estas once opciones:
+Abre **Configuración → Apariencia → Color de acento del tema** para elegir uno de estos diez círculos; pasa el cursor para ver su nombre:
 
-- **Original (cian)**: el acento predeterminado, alineado con la suite y el icono de la app.
-- **Índigo**: el antiguo violeta original de CyberNotes.
-- **Rosa**
-- **Verde**
-- **Naranja**
-- **Violeta**
+- **Cian**: el acento predeterminado, alineado con la suite y el icono de la app.
 - **Azul**
+- **Violeta**: también recibe ajustes antiguos de Índigo.
+- **Fucsia**
+- **Rosa**
 - **Rojo**
-- **Menta**
-- **Ámbar**
+- **Coral**
+- **Ámbar**: también recibe ajustes antiguos de Naranja.
+- **Verde**: también recibe ajustes antiguos de Menta.
 - **Plata**
 
-El acento se aplica al instante a los temas **CyberNotes** y **Claro**, con tonos adaptados a cada tema. El tema **Gris** conserva su paleta neutra y desactiva el selector; tu elección se mantiene al volver a otro tema. La selección se guarda al reiniciar y se utiliza en la pantalla de inicio y el menú de la bandeja.
+El acento se aplica al instante a los temas **CyberNotes**, **Gris** y **Claro**, con tonos adaptados a cada tema. Elegir **Plata** mantiene **Gris** en escala de grises pura; tu elección se conserva al volver a otro tema. La selección se guarda al reiniciar y se utiliza en la pantalla de inicio y el menú de la bandeja.
 
 ### Intensidad del color
 Ajusta la viveza del color en el tema con color:

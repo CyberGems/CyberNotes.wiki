@@ -2,7 +2,7 @@
 
 # Customization
 
-CyberNotes offers extensive customization: 3 visual themes, 11 accent colors, glass effects, backgrounds, and UI scaling.
+CyberNotes offers extensive customization: 3 visual themes, 10 accent colors, glass effects, backgrounds, and UI scaling.
 
 ---
 
@@ -12,26 +12,25 @@ CyberNotes offers extensive customization: 3 visual themes, 11 accent colors, gl
 | Theme | Description |
 |---|---|
 | **CyberNotes** | Default dark theme with a colour accent |
-| **Gray** | Refined grayscale theme, no colour |
+| **Gray** | Refined grayscale surfaces with your accent |
 | **Light** | Light theme with a colour accent |
 
 ### Accent Color
 
-Open **Settings → Appearance → Accent color** to choose one of these eleven options:
+Open **Settings → Appearance → Theme accent color** to choose one of these ten round swatches; hover a swatch to see its name:
 
-- **Original (cyan)**: the default accent, aligned with the suite and app icon.
-- **Indigo**: the former original CyberNotes violet.
-- **Pink**
-- **Green**
-- **Orange**
-- **Violet**
+- **Cyan**: the default accent, aligned with the suite and app icon.
 - **Blue**
+- **Violet**: also receives legacy Indigo settings.
+- **Pink**
+- **Rose**
 - **Red**
-- **Mint**
-- **Amber**
+- **Coral**
+- **Amber**: also receives legacy Orange settings.
+- **Green**: also receives legacy Mint settings.
 - **Silver**
 
-The accent applies instantly to the **CyberNotes** and **Light** themes, with tones adapted to each theme. The **Gray** theme keeps its neutral palette and disables the selector; your choice is preserved when you return to another theme. The selection is saved across restarts and used by the startup screen and tray menu.
+The accent applies instantly to the **CyberNotes**, **Gray**, and **Light** themes, with tones adapted to each theme. Choosing **Silver** keeps **Gray** in pure grayscale; your choice is preserved when you return to another theme. The selection is saved across restarts and used by the startup screen and tray menu.
 
 ### Color Intensity
 Adjust color vibrancy for the colorful theme:

@@ -85,7 +85,7 @@ Settings → Lock keys can turn Caps Lock off after an adjustable period of keyb
 
 ### Can I change the accent color?
 
-Yes. **Settings → Appearance → Accent color** offers eleven colors, including the default **Original (cyan)**, the former original **Indigo** and **Silver**. The selection applies to CyberNotes and Light and is saved across restarts. Gray stays neutral and preserves your selection for the other themes. See [Accent Color](Customization#accent-color) for the full list.
+Yes. **Settings → Appearance → Theme accent color** offers ten round swatches: Cyan (default), Blue, Violet, Pink, Rose, Red, Coral, Amber, Green and Silver. The selection applies to CyberNotes, Gray and Light and is saved across restarts. Silver keeps Gray monochrome. See [Accent Color](Customization#accent-color) for the full list.
 
 ### Can I use a custom background?
 Yes. Set a custom wallpaper in Settings → Appearance.
