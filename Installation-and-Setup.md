@@ -50,12 +50,12 @@ To continue:
 
 ## First run
 
-On the first launch with a new profile, CyberNotes opens a welcome screen before any note is created:
+On the first launch with a new profile, CyberNotes opens the quick setup before any note is created:
 
 1. Choose the interface language; the welcome notes are created in that language
 2. Pick a theme, previewed live as you choose
 3. Optionally set the name used in time-based greetings (you can skip it)
-4. Choose **Get started** or **Skip** to complete setup and create the welcome notes, or close the app from the welcome screen to leave setup pending for the next launch
+4. Choose **Get started** or **Skip** to complete setup and create the welcome notes, or close the app from the quick setup to leave setup pending for the next launch
 
 Existing libraries skip this screen. There is no menu entry to reopen it after setup.
 

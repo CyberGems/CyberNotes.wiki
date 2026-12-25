@@ -34,7 +34,7 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 
 1. Download from [Releases](https://github.com/CyberGems/CyberNotes/releases/latest)
 2. Run the installer
-3. Complete the first-run setup (language, theme and optional name)
+3. Complete the quick setup (language, theme and optional name)
 4. Create your first note
 5. Press `Alt+Shift+N` to toggle the window
 

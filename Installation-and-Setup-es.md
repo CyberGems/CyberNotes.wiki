@@ -51,12 +51,12 @@ Para continuar:
 
 ## Primer arranque
 
-En el primer inicio con un perfil nuevo, CyberNotes muestra una pantalla de bienvenida antes de crear cualquier nota:
+En el primer inicio con un perfil nuevo, CyberNotes muestra la configuración rápida antes de crear cualquier nota:
 
 1. Elige el idioma de la interfaz; las notas de bienvenida se crean en ese idioma
 2. Elige un tema, con vista previa en vivo mientras decides
 3. Opcionalmente, escribe el nombre que se usará en los saludos según la hora (puedes omitirlo)
-4. Elige **Comenzar** u **Omitir** para completar la configuración y crear las notas de bienvenida, o cierra la aplicación desde la pantalla de bienvenida para dejar la configuración inicial pendiente hasta el próximo inicio
+4. Elige **Comenzar** u **Omitir** para completar la configuración y crear las notas de bienvenida, o cierra la aplicación desde la configuración rápida para dejar la configuración pendiente hasta el próximo inicio
 
 Las bibliotecas existentes omiten esta pantalla. No hay ninguna entrada de menú para volver a abrirla después de la configuración.
 

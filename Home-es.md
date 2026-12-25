@@ -34,7 +34,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberNotes.
 
 1. Descarga la [última versión](https://github.com/CyberGems/CyberNotes/releases/latest)
 2. Ejecuta el instalador
-3. Completa la configuración inicial (idioma, tema y nombre opcional)
+3. Completa la configuración rápida (idioma, tema y nombre opcional)
 4. Crea tu primera nota
 5. Pulsa `Alt+Shift+N` para mostrar u ocultar la ventana
 
