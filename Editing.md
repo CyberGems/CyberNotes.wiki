@@ -4,6 +4,10 @@
 
 CyberNotes uses the TipTap editor (ProseMirror) for rich text editing with markdown shortcuts, document tools, and autosave.
 
+![CyberNotes floating notes arranged over the main workspace](images/floating-note-en.png)
+
+*Floating notes pinned above the main window.*
+
 ---
 
 ## Rich Text Formatting

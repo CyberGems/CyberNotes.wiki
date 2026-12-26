@@ -4,6 +4,10 @@
 
 CyberNotes utiliza el editor TipTap (ProseMirror) para el texto enriquecido, con atajos Markdown, herramientas de documento y guardado automático.
 
+![Notas flotantes de CyberNotes dispuestas sobre el espacio de trabajo principal](images/floating-note-es.png)
+
+*Notas flotantes fijadas sobre la ventana principal.*
+
 ---
 
 ## Formato de texto enriquecido
