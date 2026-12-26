@@ -12,6 +12,10 @@ Aquí puedes consultar las funciones y el uso detallado de CyberNotes.
 
 > ¿Eres nuevo? Empieza con [¿Cómo se usa CyberNotes?](How-Do-You-Use-es) para ver ejemplos sencillos del día a día.
 
+![Espacio de trabajo de CyberNotes con barra lateral de carpetas coloridas, nota de bienvenida con formato, barra de herramientas y nota flotante](images/main-es.png)
+
+*Panel de carpetas, editor con formato, barra de herramientas y nota flotante.*
+
 ---
 
 ## Funciones de un vistazo

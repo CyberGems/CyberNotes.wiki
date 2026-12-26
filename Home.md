@@ -12,6 +12,10 @@ Here you can learn about the functions and detailed usage of CyberNotes.
 
 > New here? Start with [How do you use CyberNotes?](How-Do-You-Use) for simple everyday examples.
 
+![CyberNotes workspace with colorful folder sidebar, formatted welcome note, rich toolbar and floating note](images/main-en.png)
+
+*Folder sidebar, formatted editor, rich toolbar and floating sticky note.*
+
 ---
 
 ## Key Features at a Glance
